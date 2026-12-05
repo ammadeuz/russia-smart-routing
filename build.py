@@ -295,6 +295,17 @@ def build(args, target):
         # Use typed lines; a negative mask is visible and deliberately not a raw router import.
         lines = {f"{k}:{v}" for k, v in rows} | {f"exclude_domain_suffix:{v}" for v in masks}
         (target / f"{name}.lst").write_text("\n".join(sorted(lines)) + "\n")
+        exported = [binary, target / f"{name}.lst", rules_path]
+        if kind == "ip":
+            # Forkozz treats external SRS categories as both domain and subnet sets.
+            # Raw IPv4 CIDRs are rejected by the domain parser and read by the subnet parser.
+            router_file = target / f"{name}_ipv4.lst"
+            ipv4 = sorted(v for _, v in rows if ip_network(v).version == 4)
+            guard(f"{name} IPv4", len(ipv4))
+            router_file.write_text("\n".join(ipv4) + "\n")
+            exported.append(router_file)
+        else:
+            router_file = binary
         prior = previous / f"{name}.lst" if previous else None
         before = set(prior.read_text().splitlines()) if prior and prior.exists() else set()
         added, removed = lines - before, before - lines
@@ -312,14 +323,15 @@ def build(args, target):
             "input_unique": len(origins), "total": len(rows), "counts": counts(rows),
             "negative_masks": len(masks), "excluded": len(skipped),
             "examples": sorted(lines - {f"exclude_domain_suffix:{v}" for v in masks})[:5],
-            "files": {ext: {"path": f"{name}.{ext}", "sha256": digest(target / f"{name}.{ext}"),
-                            "bytes": (target / f"{name}.{ext}").stat().st_size}
-                      for ext in ("srs", "lst", "json")}
+            "files": {("router_ipv4" if p.name.endswith("_ipv4.lst") else p.suffix[1:]):
+                      {"path": p.name, "sha256": digest(p), "bytes": p.stat().st_size}
+                      for p in exported}
         }
         bucket = "domain_lists" if kind == "domain" else "categories"
         catalog[bucket].append({"id": f"rsr_{name}", "name_ru": title, "source": "russia-smart-routing",
-                                "source_name": group, "format": "srs", "kind": "domains" if kind == "domain" else "subnets",
-                                "file": binary.name, "url": f"{catalog['base_url']}/{binary.name}"})
+                                "source_name": group, "format": router_file.suffix[1:],
+                                "kind": "domains" if kind == "domain" else "subnets",
+                                "file": router_file.name, "url": f"{catalog['base_url']}/{router_file.name}"})
 
     blocked = set(POLICY["shared_domain_roots"])
     for name, title, sources_for_list in [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "built_at": "2026-12-05T02:43:08.931366+00:00",
+  "built_at": "2026-12-05T03:21:06.637748+00:00",
   "upstream_commit": "dff59c28d828c2ccb64c12b49af248322ecf1cd3",
   "upstream_generated_at": "2026-12-04T20:46:43Z",
   "compiler": "sing-box version 1.12.14",
@@ -1000,6 +1000,11 @@
           "path": "essential_ip.json",
           "sha256": "26dba4e24b3908e67b8a321daaa0f07086396908b50b62737bff5e7b20438f83",
           "bytes": 16711
+        },
+        "router_ipv4": {
+          "path": "essential_ip_ipv4.lst",
+          "sha256": "3487535ee61da5347272f7a6c9c41a229eb63452e8fc4db3945a889313d16ad6",
+          "bytes": 8788
         }
       }
     },
@@ -1043,6 +1048,11 @@
           "path": "extended_ip.json",
           "sha256": "7dcfd191a061cb4e2fd1557e010f45d7895d9c398ed15aed8ac036a633ecef1d",
           "bytes": 334546
+        },
+        "router_ipv4": {
+          "path": "extended_ip_ipv4.lst",
+          "sha256": "c011d5afdd7ac6dad63b1a1b3b932b19bac13471b7d5d3d9bb2ae951a0b1dcbd",
+          "bytes": 203478
         }
       }
     }

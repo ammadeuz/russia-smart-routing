@@ -140,20 +140,20 @@
       "name_ru": "Essential IP — Telegram, Discord, Meta",
       "source": "russia-smart-routing",
       "source_name": "Essential IP",
-      "format": "srs",
+      "format": "lst",
       "kind": "subnets",
-      "file": "essential_ip.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/essential_ip.srs"
+      "file": "essential_ip_ipv4.lst",
+      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/essential_ip_ipv4.lst"
     },
     {
       "id": "rsr_extended_ip",
       "name_ru": "Extended IP — опционально",
       "source": "russia-smart-routing",
       "source_name": "Extended IP",
-      "format": "srs",
+      "format": "lst",
       "kind": "subnets",
-      "file": "extended_ip.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/extended_ip.srs"
+      "file": "extended_ip_ipv4.lst",
+      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/extended_ip_ipv4.lst"
     }
   ]
 }

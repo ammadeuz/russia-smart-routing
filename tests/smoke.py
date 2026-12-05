@@ -1,6 +1,7 @@
 """Verify catalog artifacts and representative routing with the actual binary matcher."""
 import argparse
 from hashlib import sha256
+from ipaddress import ip_network
 import json
 from pathlib import Path
 import subprocess
@@ -18,9 +19,15 @@ def main():
     assert len(items) == len(manifest["lists"]) == len({i["id"] for i in items})
     for item in items:
         name = item["id"].removeprefix("rsr_")
-        assert item["format"] == "srs" and item["source_name"]
-        assert item["url"] == f'{catalog["base_url"]}/{name}.srs'
-        assert (item in catalog["categories"]) == name.endswith("_ip")
+        is_ip = name.endswith("_ip")
+        assert (item in catalog["categories"]) == is_ip
+        expected_file = f"{name}_ipv4.lst" if is_ip else f"{name}.srs"
+        assert item["format"] == ("lst" if is_ip else "srs") and item["source_name"]
+        assert item["file"] == expected_file and item["url"] == f'{catalog["base_url"]}/{expected_file}'
+        if is_ip:
+            plain = (root / expected_file).read_text().splitlines()
+            networks = json.loads((root / f"{name}.json").read_text())["rules"][0]["ip_cidr"]
+            assert plain and plain == sorted(v for v in networks if ip_network(v).version == 4)
         for file in manifest["lists"][name]["files"].values():
             assert sha256((root / file["path"]).read_bytes()).hexdigest() == file["sha256"]
 

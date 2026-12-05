@@ -22,6 +22,6 @@ awk -F '\\t' -v kp=zmc0_ -v gname=Russia -v idx="$2/index" -v meta="$2/meta" "$Z
     manifest = json.loads(catalog.read_text())
     expect = [(e, "d") for e in manifest["domain_lists"]] + [(e, "s") for e in manifest["categories"]]
     actual = set((temp / "index").read_text().splitlines())
-    assert actual == {f'zmc0_{e["id"]}|srs|{e["url"]}|{kind}' for e, kind in expect}
+    assert actual == {f'zmc0_{e["id"]}|{e["format"]}|{e["url"]}|{kind}' for e, kind in expect}
     assert len((temp / "services").read_text().splitlines()) == len(expect)
     print(f"OK: Zapret-Manager imported {len(expect)} catalog entries")
