@@ -1,0 +1,64 @@
+name: Rebuild catalog
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths-ignore:
+      - 'public/**'
+      - 'README.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-${{ github.event_name == 'pull_request' && github.ref || 'publication' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: ${{ github.event_name != 'pull_request' }}
+      - name: Fetch upstream snapshot and pinned compiler
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth=1 https://github.com/Dushnilin/tachyon-lists "$RUNNER_TEMP/tachyon"
+          cd "$RUNNER_TEMP"
+          archive=sing-box-1.12.14-linux-amd64.tar.gz
+          curl -fLsS --retry 3 --max-time 120 -o "$archive" "https://github.com/SagerNet/sing-box/releases/download/v1.12.14/$archive"
+          echo "da47b82d032048f313f6448843a50162e14ed28f7d0f3bd69266ec0e5a2f458b  $archive" | sha256sum -c -
+          tar -xzf "$archive"
+          echo "$RUNNER_TEMP/sing-box-1.12.14-linux-amd64" >> "$GITHUB_PATH"
+      - name: Stage and verify complete catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -v
+          python3 build.py --upstream "$RUNNER_TEMP/tachyon" \
+            --out "$RUNNER_TEMP/candidate" --previous public \
+            --base-url "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$RSR_DEFAULT_BRANCH/public"
+          python3 tests/smoke.py "$RUNNER_TEMP/candidate"
+        env:
+          RSR_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      - name: Publish validated catalog in one commit
+        if: github.ref_name == github.event.repository.default_branch && github.event_name != 'pull_request'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tests/install_candidate.py "$RUNNER_TEMP/candidate" public
+          git add -A -- public
+          if git diff --cached --quiet; then
+            echo 'Catalog already current'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Update validated routing catalog'
+          git push origin "HEAD:$GITHUB_REF"

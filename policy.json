@@ -1,0 +1,44 @@
+{
+  "regional": ["russia_inside", "block", "geoblock", "refilter", "antifilter"],
+  "services": {
+    "youtube": ["YouTube и YouTube Music", ["youtube"]],
+    "telegram": ["Telegram", ["telegram"]],
+    "discord": ["Discord", ["discord"]],
+    "ai_all": ["AI", ["ai_all"]],
+    "meta": ["Meta", ["meta"]],
+    "whatsapp": ["WhatsApp", ["whatsapp"]],
+    "signal": ["Signal", []],
+    "github": ["GitHub", ["github"]],
+    "opencode": ["OpenCode", []],
+    "huggingface": ["Hugging Face", ["huggingface"]],
+    "social": ["X и Reddit", ["twitter", "reddit"]],
+    "media": ["Spotify, Twitch и TikTok", ["spotify", "twitch", "tiktok"]]
+  },
+  "local": {
+    "youtube": ["music.youtube.com"],
+    "signal": ["signal.org", "signal.art", "signal.group", "signal.link", "signal.me", "signal.tube"],
+    "opencode": ["opencode.ai"]
+  },
+  "local_sources": {
+    "youtube": "https://music.youtube.com/",
+    "signal": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
+    "opencode": "https://opencode.ai/docs/providers/"
+  },
+  "essential_ip": ["telegram", "discord", "meta"],
+  "extended_ip": ["refilter", "antifilter", "twitter"],
+  "regional_direct": ["ru_whitelist", "ru_only_inside"],
+  "shared_ip": ["cloudflare", "cloudfront", "hetzner", "ovh", "digitalocean"],
+  "shared_domain_roots": [
+    "akamai.net", "akamaiedge.net", "akamaihd.net", "akamai.com", "akamaized.net",
+    "amazonaws.com", "azure.com", "azureedge.net", "cloudapp.azure.com", "webpubsub.azure.com",
+    "cloudflare.com", "cloudflare.net", "cloudflare-dns.com", "cloudfront.net", "workers.dev", "pages.dev",
+    "fastly.net", "fastly.com", "fastlylb.net", "edgekey.net", "edgesuite.net", "digitaloceanspaces.com",
+    "doubleclick.net", "google.com", "googleapis.com", "googleusercontent.com", "gstatic.com",
+    "gvt1.com", "gvt2.com", "google.com.hk", "appspot.com", "firebaseapp.com", "web.app",
+    "apple.com", "icloud.com", "microsoft.com", "live.com", "windows.net", "office.com",
+    "office365.com", "onmicrosoft.com", "azurewebsites.net", "herokuapp.com", "vercel.app", "netlify.app",
+    "github.io", "githubusercontent.com", "githubassets.com"
+  ],
+  "allow_service_roots": {"github": ["githubusercontent.com", "githubassets.com"]},
+  "min_counts": {"russia_inside": 50000, "block": 500, "geoblock": 600, "refilter": 50000, "antifilter": 500, "youtube": 100}
+}

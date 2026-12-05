@@ -1,0 +1,2525 @@
+{
+  "schema": 1,
+  "built_at": "2026-12-05T02:43:08.931366+00:00",
+  "upstream_commit": "dff59c28d828c2ccb64c12b49af248322ecf1cd3",
+  "upstream_generated_at": "2026-12-04T20:46:43Z",
+  "compiler": "sing-box version 1.12.14",
+  "sources": {
+    "ai_all": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ai_all.json",
+          "sha256": "98ba92a186f4469118f48e40f3701a955f24ba20911617ee0995d5727affb63d"
+        }
+      },
+      "counts": {
+        "domain": 14,
+        "domain_regex": 1,
+        "domain_suffix": 441
+      },
+      "total": 456,
+      "unique": 456
+    },
+    "antifilter": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/antifilter.json",
+          "sha256": "66b7e431b134db88d9c63941fd0325bbdd6e0ae3236bcc1829d394cc6a772315"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/antifilter.lst",
+          "sha256": "4e3faf85de6c64666a26c0c0586e9055a38f0a182a01eacb680c59a8f54e056e"
+        }
+      },
+      "counts": {
+        "domain_suffix": 419,
+        "ip_cidr": 811
+      },
+      "total": 1230,
+      "unique": 1230
+    },
+    "block": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/block.json",
+          "sha256": "2744786ea91e71fc32855b75a181db31d6cf64c0f4bf266df7ff0a4800915091"
+        }
+      },
+      "counts": {
+        "domain_suffix": 998
+      },
+      "total": 998,
+      "unique": 998
+    },
+    "cloudflare": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/cloudflare.json",
+          "sha256": "b9d0a00bd5566f8738c8774a4d1e94906b28399b18f08b2774b1341964e761d9"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/cloudflare.lst",
+          "sha256": "9da903107eaa08f0702fb6213fa140267c9904f968ce0f7b32d647f95a50c3a7"
+        }
+      },
+      "counts": {
+        "ip_cidr": 22
+      },
+      "total": 22,
+      "unique": 22
+    },
+    "cloudfront": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/cloudfront.json",
+          "sha256": "5f158f12078055e6e64bc84e0ff98e8a40585c8dd562f0a3902487f326b16825"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/cloudfront.lst",
+          "sha256": "261be8d68bfaac935a57982ad3b1162ac98bfe5cc0a45b4461bc8fab073c8b86"
+        }
+      },
+      "counts": {
+        "ip_cidr": 217
+      },
+      "total": 217,
+      "unique": 217
+    },
+    "digitalocean": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/digitalocean.json",
+          "sha256": "e29837a0d2896d983e25cb6a39934b8b7b83a3f847d63fb1a98e689b57484665"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/digitalocean.lst",
+          "sha256": "dfaf25efb934e28b071f06f54ff13c2bc4d3b75ebcfc26975b063f88fe7a552c"
+        }
+      },
+      "counts": {
+        "ip_cidr": 193
+      },
+      "total": 193,
+      "unique": 193
+    },
+    "discord": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/discord.json",
+          "sha256": "de3f18e3baababee090684798cf1f1c41eee00c108dec6d5f989a0dfe2d2f4bf"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/discord.lst",
+          "sha256": "0a73a1256630e3ba94507cb74f5503eccc94df7f016851d1f13af3d0185e18e6"
+        }
+      },
+      "counts": {
+        "domain": 2,
+        "domain_suffix": 27,
+        "ip_cidr": 457
+      },
+      "total": 486,
+      "unique": 486
+    },
+    "geoblock": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/geoblock.json",
+          "sha256": "37611b7c4826d49578640c2b97476fc99ae0f12d39d654d96ff284af36edc722"
+        }
+      },
+      "counts": {
+        "domain_keyword": 105,
+        "domain_regex": 5,
+        "domain_suffix": 1194
+      },
+      "total": 1304,
+      "unique": 1304
+    },
+    "github": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/github.json",
+          "sha256": "2b5472380c5a57405acd591e637c3efa8dbd9891e4a5590f52645a81ce20fc95"
+        }
+      },
+      "counts": {
+        "domain": 27,
+        "domain_regex": 1,
+        "domain_suffix": 33
+      },
+      "total": 61,
+      "unique": 61
+    },
+    "hetzner": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/hetzner.json",
+          "sha256": "8b3e902977bdc4b17f160ff05864091a931c6214b1bcb832aa8f888f5c43b5b8"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/hetzner.lst",
+          "sha256": "0cce94ebf917b67f97ae5d92f07675eb5d9b3d996b125d35288b29c93552c431"
+        }
+      },
+      "counts": {
+        "ip_cidr": 94
+      },
+      "total": 94,
+      "unique": 94
+    },
+    "huggingface": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/huggingface.json",
+          "sha256": "ec897945fb325a3af065309ee024e80046f4a27f0261be80c03209e3011da09f"
+        }
+      },
+      "counts": {
+        "domain_suffix": 49
+      },
+      "total": 49,
+      "unique": 49
+    },
+    "meta": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/meta.json",
+          "sha256": "1a97f641d62ea94d0fa0b1c16993c36acd2a5191571a5bab46957b0878cf57a9"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/meta.lst",
+          "sha256": "f5f548d4d6dbfc50771e588dd350d59386d3a8cbb62fab68aa7ffc462309203c"
+        }
+      },
+      "counts": {
+        "domain": 1,
+        "domain_suffix": 486,
+        "ip_cidr": 124
+      },
+      "total": 611,
+      "unique": 611
+    },
+    "ovh": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ovh.json",
+          "sha256": "2387a4f879c0dddfcf8919ab38adf0fe58e042d64b74e4c9cc0af5209969c1ed"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/ovh.lst",
+          "sha256": "b061c639ceb6880cb97358d08c3536fdccae30ad3e9743631e3fd9fd39d53aca"
+        }
+      },
+      "counts": {
+        "ip_cidr": 739
+      },
+      "total": 739,
+      "unique": 739
+    },
+    "reddit": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/reddit.json",
+          "sha256": "88d3193a2dceb9d24b899f7570ea131e37b822e26f425f9e4832462db9109a59"
+        }
+      },
+      "counts": {
+        "domain_suffix": 12
+      },
+      "total": 12,
+      "unique": 12
+    },
+    "refilter": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/refilter.json",
+          "sha256": "3ec149111efd27099c16c953b6a7a3499b6027968d5a41c973a4b9b3d58c063e"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/refilter.lst",
+          "sha256": "ef1e2d3d816940c0c8f61d3902b4a4dbce3decd63f6d16def413f780a6d1c2d5"
+        }
+      },
+      "counts": {
+        "domain_suffix": 72849,
+        "ip_cidr": 13652
+      },
+      "total": 86501,
+      "unique": 86501
+    },
+    "ru_only_inside": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ru_only_inside.json",
+          "sha256": "2e38a6b0a6d357bc9567404adc24873d48affc803658e56ecefe6dadc76e7e1f"
+        }
+      },
+      "counts": {
+        "domain_suffix": 442
+      },
+      "total": 442,
+      "unique": 442
+    },
+    "ru_whitelist": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ru_whitelist.json",
+          "sha256": "7a1af7d35b75bda3c14b7c51d7ba260ee28d7dd1790694e8e8c81561831384ae"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/ru_whitelist.lst",
+          "sha256": "5cf0b8862ad4f3318831dcf2e94076e221320ff47d77f1a12ebe661f613f70f6"
+        }
+      },
+      "counts": {
+        "domain_keyword": 9,
+        "domain_suffix": 432,
+        "ip_cidr": 6710
+      },
+      "total": 7151,
+      "unique": 7151
+    },
+    "russia_inside": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/russia_inside.json",
+          "sha256": "1e1a36a1bea5d4a3b4d77a179bd2431edc9cd9be73b887bb2dfa8114af7434bf"
+        }
+      },
+      "counts": {
+        "domain_keyword": 105,
+        "domain_regex": 5,
+        "domain_suffix": 73308
+      },
+      "total": 73418,
+      "unique": 73418
+    },
+    "spotify": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/spotify.json",
+          "sha256": "537869311d57839b03c3cea8f475bea7b06a1b7b4726f19822bbde30c84a5f20"
+        }
+      },
+      "counts": {
+        "domain": 7,
+        "domain_suffix": 18
+      },
+      "total": 25,
+      "unique": 25
+    },
+    "telegram": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/telegram.json",
+          "sha256": "f9239c959f8f1ba325b40b8a20cbbc4c8fe602c4c2354054d881e9e174bfc756"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/telegram.lst",
+          "sha256": "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961"
+        }
+      },
+      "counts": {
+        "domain_suffix": 27,
+        "ip_cidr": 12
+      },
+      "total": 39,
+      "unique": 39
+    },
+    "tiktok": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/tiktok.json",
+          "sha256": "e39e95b00134975c1d79b5272dda8010f1effe861d0a8a88149610b3e0750f70"
+        }
+      },
+      "counts": {
+        "domain": 1,
+        "domain_suffix": 48
+      },
+      "total": 49,
+      "unique": 49
+    },
+    "twitch": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/twitch.json",
+          "sha256": "9e9ee55da1b92b0ec5ef51d8badf599663f6c5de730c7e1a40465a2d067ab74b"
+        }
+      },
+      "counts": {
+        "domain": 2,
+        "domain_suffix": 41
+      },
+      "total": 43,
+      "unique": 43
+    },
+    "twitter": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/twitter.json",
+          "sha256": "cd08757d5c17b5d0c8aef4b92b3f2b50f72fe2c979de7acadca1e2dae72a2b12"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/twitter.lst",
+          "sha256": "655a38a1c06a6131c4c705783c00b033a187d6c39bf15fde4b936207f4c00961"
+        }
+      },
+      "counts": {
+        "domain_suffix": 26,
+        "ip_cidr": 20
+      },
+      "total": 46,
+      "unique": 46
+    },
+    "whatsapp": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/whatsapp.json",
+          "sha256": "9bf597566f45397b3b48da4ecbbdd9ffaa3f770992b09550b1e59e71fcab5182"
+        }
+      },
+      "counts": {
+        "domain_suffix": 9
+      },
+      "total": 9,
+      "unique": 9
+    },
+    "youtube": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/youtube.json",
+          "sha256": "9afef02a5badc49e4c430e8c31c7bbaa6e4505380c121cc39dea06d5e3d6a372"
+        }
+      },
+      "counts": {
+        "domain_suffix": 182
+      },
+      "total": 182,
+      "unique": 182
+    }
+  },
+  "local_sources": {
+    "youtube": "https://music.youtube.com/",
+    "signal": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
+    "opencode": "https://opencode.ai/docs/providers/"
+  },
+  "lists": {
+    "universal": {
+      "title": "Universal — домены",
+      "group": "Universal",
+      "sources": [
+        "russia_inside",
+        "block",
+        "geoblock",
+        "refilter",
+        "antifilter"
+      ],
+      "input_counts": {
+        "domain_keyword": 210,
+        "domain_regex": 10,
+        "domain_suffix": 148768
+      },
+      "input_unique": 74252,
+      "total": 74138,
+      "counts": {
+        "domain_regex": 5,
+        "domain_suffix": 74133
+      },
+      "negative_masks": 740,
+      "excluded": 114,
+      "examples": [
+        "domain_regex:(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+        "domain_regex:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+        "domain_regex:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+        "domain_regex:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+        "domain_regex:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+      ],
+      "files": {
+        "srs": {
+          "path": "universal.srs",
+          "sha256": "0deb2e6217694b4731628d6b08f773f49ce0c9f23fa02e8fcec8239ad612d3f5",
+          "bytes": 470020
+        },
+        "lst": {
+          "path": "universal.lst",
+          "sha256": "b7474f40c1ba9fde906cd4d425a37c889c065488510699ea908d9d0805955726",
+          "bytes": 2227369
+        },
+        "json": {
+          "path": "universal.json",
+          "sha256": "142852f847c230ba74da2e11c6ab73e690d6065627a116efab5ed24a60d8fc2b",
+          "bytes": 2296658
+        }
+      }
+    },
+    "youtube": {
+      "title": "YouTube и YouTube Music",
+      "group": "Services",
+      "sources": [
+        "youtube",
+        "local:youtube"
+      ],
+      "input_counts": {
+        "domain_suffix": 183
+      },
+      "input_unique": 183,
+      "total": 183,
+      "counts": {
+        "domain_suffix": 183
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:ggpht.cn",
+        "domain_suffix:ggpht.com",
+        "domain_suffix:googlevideo.com",
+        "domain_suffix:jnn-pa.googleapis.com",
+        "domain_suffix:lh3.googleusercontent.com"
+      ],
+      "files": {
+        "srs": {
+          "path": "youtube.srs",
+          "sha256": "7f5d9168fda2b6b197cdf61ad79c18898b8986040da69cc811d3702206b17b87",
+          "bytes": 1214
+        },
+        "lst": {
+          "path": "youtube.lst",
+          "sha256": "eed2b1f927a2b40ed58f6ec4bdffa84a5dc8c91a9deada60108ffeab11f7d7c0",
+          "bytes": 5078
+        },
+        "json": {
+          "path": "youtube.json",
+          "sha256": "4f4eca736bcf99573d89038020aaa942e1da30b3795a2f040a6bd791ca50dcd8",
+          "bytes": 4610
+        }
+      }
+    },
+    "telegram": {
+      "title": "Telegram",
+      "group": "Services",
+      "sources": [
+        "telegram"
+      ],
+      "input_counts": {
+        "domain_suffix": 27
+      },
+      "input_unique": 27,
+      "total": 27,
+      "counts": {
+        "domain_suffix": 27
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:api.imem.app",
+        "domain_suffix:api.swiftgram.app",
+        "domain_suffix:cdn-telegram.org",
+        "domain_suffix:comments.app",
+        "domain_suffix:contest.com"
+      ],
+      "files": {
+        "srs": {
+          "path": "telegram.srs",
+          "sha256": "946ba03a9a26bd8e961624c1ba0994df689ddb4f0f2a099ef8d095a3b4acf7b5",
+          "bytes": 295
+        },
+        "lst": {
+          "path": "telegram.lst",
+          "sha256": "8d0e2751784c9ef6278ab9b5817eb498107e5be3e85e6888c4c81650c8aeee39",
+          "bytes": 709
+        },
+        "json": {
+          "path": "telegram.json",
+          "sha256": "d4332a58625054d9e75a4e73ed50bea66f1617c956afa2132e13baffaab708b7",
+          "bytes": 709
+        }
+      }
+    },
+    "discord": {
+      "title": "Discord",
+      "group": "Services",
+      "sources": [
+        "discord"
+      ],
+      "input_counts": {
+        "domain": 2,
+        "domain_suffix": 27
+      },
+      "input_unique": 29,
+      "total": 29,
+      "counts": {
+        "domain": 2,
+        "domain_suffix": 27
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain:discord-attachments-uploads-prd.storage.googleapis.com",
+        "domain:hammerandchisel.ssl.zendesk.com",
+        "domain_suffix:airhorn.solutions",
+        "domain_suffix:airhornbot.com",
+        "domain_suffix:bigbeans.solutions"
+      ],
+      "files": {
+        "srs": {
+          "path": "discord.srs",
+          "sha256": "18433a1ac5d3d0156b7645449f3d046dc094018e5632973ac8013dfcc469e1e2",
+          "bytes": 416
+        },
+        "lst": {
+          "path": "discord.lst",
+          "sha256": "d9326e90e13e1952572e93ea0b0c93f2ebade0667416142481772c308adcd395",
+          "bytes": 898
+        },
+        "json": {
+          "path": "discord.json",
+          "sha256": "af354d1b9be751f630673b368cccca8065bd72584cc7ae529286c4db6715bfc9",
+          "bytes": 932
+        }
+      }
+    },
+    "ai_all": {
+      "title": "AI",
+      "group": "Services",
+      "sources": [
+        "ai_all"
+      ],
+      "input_counts": {
+        "domain": 14,
+        "domain_regex": 1,
+        "domain_suffix": 441
+      },
+      "input_unique": 456,
+      "total": 456,
+      "counts": {
+        "domain": 14,
+        "domain_regex": 1,
+        "domain_suffix": 441
+      },
+      "negative_masks": 740,
+      "excluded": 0,
+      "examples": [
+        "domain:appsgenaiserver-pa.clients.google.com",
+        "domain:appsgenaiserver-pa.googleapis.com",
+        "domain:copilot-telemetry-service.githubusercontent.com",
+        "domain:copilot-telemetry.githubusercontent.com",
+        "domain:geminiweb-pa.clients.google.com"
+      ],
+      "files": {
+        "srs": {
+          "path": "ai_all.srs",
+          "sha256": "3b2f498591116f5d5ecde5c26941dd8c10d14a0898884932b93b47623f18f447",
+          "bytes": 8433
+        },
+        "lst": {
+          "path": "ai_all.lst",
+          "sha256": "2eec93101a9f33102eb38fc9c9faae83b6fbf51dc824b60481aff58a4b01f770",
+          "bytes": 38149
+        },
+        "json": {
+          "path": "ai_all.json",
+          "sha256": "2cc2db3d6f5ad018d59a6aa77c35e6edaed46d84e608102ba8562c218373b23b",
+          "bytes": 33870
+        }
+      }
+    },
+    "meta": {
+      "title": "Meta",
+      "group": "Services",
+      "sources": [
+        "meta"
+      ],
+      "input_counts": {
+        "domain": 1,
+        "domain_suffix": 486
+      },
+      "input_unique": 487,
+      "total": 487,
+      "counts": {
+        "domain": 1,
+        "domain_suffix": 486
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain:fbcdn-a.akamaihd.net",
+        "domain_suffix:aboutfacebook.com",
+        "domain_suffix:accessfacebookfromschool.com",
+        "domain_suffix:acebooik.com",
+        "domain_suffix:acebook.com"
+      ],
+      "files": {
+        "srs": {
+          "path": "meta.srs",
+          "sha256": "f4f23c0079e361de3be9f2e7127310d21a0360bb2a4cb798a74866e63e603154",
+          "bytes": 3801
+        },
+        "lst": {
+          "path": "meta.lst",
+          "sha256": "01225eefd1a31de7ac553ee2982024c9d3fd5d9b3022a648f9cbde0e6dc95468",
+          "bytes": 14650
+        },
+        "json": {
+          "path": "meta.json",
+          "sha256": "00f050984ca945e74a2bbafa309f28564c65638f6702856dddb71fdb978685a5",
+          "bytes": 13303
+        }
+      }
+    },
+    "whatsapp": {
+      "title": "WhatsApp",
+      "group": "Services",
+      "sources": [
+        "whatsapp"
+      ],
+      "input_counts": {
+        "domain_suffix": 9
+      },
+      "input_unique": 9,
+      "total": 9,
+      "counts": {
+        "domain_suffix": 9
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:wa.me",
+        "domain_suffix:whatsapp-plus.net",
+        "domain_suffix:whatsapp.cc",
+        "domain_suffix:whatsapp.com",
+        "domain_suffix:whatsapp.info"
+      ],
+      "files": {
+        "srs": {
+          "path": "whatsapp.srs",
+          "sha256": "406f04e5d4fbe969e6177067163d781a3dd3dc8ddcff346451cbd7a2f6d51255",
+          "bytes": 145
+        },
+        "lst": {
+          "path": "whatsapp.lst",
+          "sha256": "d836fd8395c56bcc90a6fa034c7d2069d8df1814b046c3935f7c9f73c38ca6a8",
+          "bytes": 245
+        },
+        "json": {
+          "path": "whatsapp.json",
+          "sha256": "9bf597566f45397b3b48da4ecbbdd9ffaa3f770992b09550b1e59e71fcab5182",
+          "bytes": 299
+        }
+      }
+    },
+    "signal": {
+      "title": "Signal",
+      "group": "Services",
+      "sources": [
+        "local:signal"
+      ],
+      "input_counts": {
+        "domain_suffix": 6
+      },
+      "input_unique": 6,
+      "total": 6,
+      "counts": {
+        "domain_suffix": 6
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:signal.art",
+        "domain_suffix:signal.group",
+        "domain_suffix:signal.link",
+        "domain_suffix:signal.me",
+        "domain_suffix:signal.org"
+      ],
+      "files": {
+        "srs": {
+          "path": "signal.srs",
+          "sha256": "83508692e90ecc9e0374f7ed6b5c5765a5cb9c2769b0d1d47549dbefa9818794",
+          "bytes": 107
+        },
+        "lst": {
+          "path": "signal.lst",
+          "sha256": "1d4c33ae27f4c7272da6f03ccb6c5048c476419bbc7b56eb78abfcc13e5d54cc",
+          "bytes": 153
+        },
+        "json": {
+          "path": "signal.json",
+          "sha256": "94f9d2aa814a1d699b53d6c0c8656abeb6d1d49e9930d65df7a62df6b3e0aae6",
+          "bytes": 216
+        }
+      }
+    },
+    "github": {
+      "title": "GitHub",
+      "group": "Services",
+      "sources": [
+        "github"
+      ],
+      "input_counts": {
+        "domain": 27,
+        "domain_regex": 1,
+        "domain_suffix": 33
+      },
+      "input_unique": 61,
+      "total": 60,
+      "counts": {
+        "domain": 27,
+        "domain_regex": 1,
+        "domain_suffix": 32
+      },
+      "negative_masks": 740,
+      "excluded": 1,
+      "examples": [
+        "domain:copilotprodattachments.blob.core.windows.net",
+        "domain:github-production-release-asset-2e65be.s3.amazonaws.com",
+        "domain:github-production-repository-file-5c1aeb.s3.amazonaws.com",
+        "domain:github-production-repository-image-32fea6.s3.amazonaws.com",
+        "domain:github-production-upload-manifest-file-7fdce7.s3.amazonaws.com"
+      ],
+      "files": {
+        "srs": {
+          "path": "github.srs",
+          "sha256": "c9450e5b2b15c51a2829b76b6bf96955bf63037def0c1413caef934a9e8b6604",
+          "bytes": 5575
+        },
+        "lst": {
+          "path": "github.lst",
+          "sha256": "2bd22d31dc1198837472f3bb44777fc8ab9886ffe81c3662b356954ab74b4e4e",
+          "bytes": 27551
+        },
+        "json": {
+          "path": "github.json",
+          "sha256": "cb898e5b769a51bf4bbfa699f2aae18b40131d716ef4770fb37ca1c71339f422",
+          "bytes": 22965
+        }
+      }
+    },
+    "opencode": {
+      "title": "OpenCode",
+      "group": "Services",
+      "sources": [
+        "local:opencode"
+      ],
+      "input_counts": {
+        "domain_suffix": 1
+      },
+      "input_unique": 1,
+      "total": 1,
+      "counts": {
+        "domain_suffix": 1
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:opencode.ai"
+      ],
+      "files": {
+        "srs": {
+          "path": "opencode.srs",
+          "sha256": "b493222b5e66a8bb7aa5374156b9939aa9ee478088a5e18a67d891767a70ebc6",
+          "bytes": 46
+        },
+        "lst": {
+          "path": "opencode.lst",
+          "sha256": "8f3363308e212004bd4926f12083fdcd94c0366a94fc82519a8344ea31c67754",
+          "bytes": 26
+        },
+        "json": {
+          "path": "opencode.json",
+          "sha256": "ffe14936115a5d927af794da30640b64dc3db480cb87e1ec34d68c3aaa596934",
+          "bytes": 104
+        }
+      }
+    },
+    "huggingface": {
+      "title": "Hugging Face",
+      "group": "Services",
+      "sources": [
+        "huggingface"
+      ],
+      "input_counts": {
+        "domain_suffix": 49
+      },
+      "input_unique": 49,
+      "total": 49,
+      "counts": {
+        "domain_suffix": 49
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:agnai.chat",
+        "domain_suffix:aidungeon.com",
+        "domain_suffix:allenai.org",
+        "domain_suffix:anythingllm.com",
+        "domain_suffix:c.ai"
+      ],
+      "files": {
+        "srs": {
+          "path": "huggingface.srs",
+          "sha256": "6721412a332a9e22ec7e394528db740ec0632684adc79e8f02ce7f1cba2a3c5e",
+          "bytes": 477
+        },
+        "lst": {
+          "path": "huggingface.lst",
+          "sha256": "42879011951e522ca3a8ced224f921f108cdebd752483a2e6dc35cbe6e5bbd86",
+          "bytes": 1286
+        },
+        "json": {
+          "path": "huggingface.json",
+          "sha256": "ec897945fb325a3af065309ee024e80046f4a27f0261be80c03209e3011da09f",
+          "bytes": 1220
+        }
+      }
+    },
+    "social": {
+      "title": "X и Reddit",
+      "group": "Services",
+      "sources": [
+        "twitter",
+        "reddit"
+      ],
+      "input_counts": {
+        "domain_suffix": 38
+      },
+      "input_unique": 38,
+      "total": 38,
+      "counts": {
+        "domain_suffix": 38
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain_suffix:bsky.app",
+        "domain_suffix:bsky.social",
+        "domain_suffix:cms-twdigitalassets.com",
+        "domain_suffix:mastodon.social",
+        "domain_suffix:periscope.tv"
+      ],
+      "files": {
+        "srs": {
+          "path": "social.srs",
+          "sha256": "9b81785946867ae55d55dfb3fa4546a7f17e2b703e5e7f56b0a2e0c586ec579c",
+          "bytes": 410
+        },
+        "lst": {
+          "path": "social.lst",
+          "sha256": "87a28e97d5cda223110cd20358e269f7badab226b12420b3464d4f6ec2788ecf",
+          "bytes": 1057
+        },
+        "json": {
+          "path": "social.json",
+          "sha256": "efc5781ac943abc752388301ebaac5d96c9fb56139ce163d29b4a87ad489e5c7",
+          "bytes": 1024
+        }
+      }
+    },
+    "media": {
+      "title": "Spotify, Twitch и TikTok",
+      "group": "Services",
+      "sources": [
+        "spotify",
+        "twitch",
+        "tiktok"
+      ],
+      "input_counts": {
+        "domain": 10,
+        "domain_suffix": 107
+      },
+      "input_unique": 117,
+      "total": 117,
+      "counts": {
+        "domain": 10,
+        "domain_suffix": 107
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "domain:audio-ak-spotify-com.akamaized.net",
+        "domain:audio4-ak-spotify-com.akamaized.net",
+        "domain:cdn-spotify-experiments.conductrics.com",
+        "domain:d1ndex63qxojbr.cloudfront.net",
+        "domain:d3stzm2eumvgb4.cloudfront.net"
+      ],
+      "files": {
+        "srs": {
+          "path": "media.srs",
+          "sha256": "c5e08af7f93080c1f3930417bbd86c620a9375bc031165f506bdfcdc5dfb8ffc",
+          "bytes": 1284
+        },
+        "lst": {
+          "path": "media.lst",
+          "sha256": "70a73f48855c6355582e204d5f44227f3af57367b066c5aa996e07cca9d8bc1a",
+          "bytes": 4000
+        },
+        "json": {
+          "path": "media.json",
+          "sha256": "cc372e3af9a5702c1fb2995380760882483c03b25838945fb81742f98eaaa161",
+          "bytes": 3826
+        }
+      }
+    },
+    "essential_ip": {
+      "title": "Essential IP — Telegram, Discord, Meta",
+      "group": "Essential IP",
+      "sources": [
+        "telegram",
+        "discord",
+        "meta"
+      ],
+      "input_counts": {
+        "ip_cidr": 593
+      },
+      "input_unique": 593,
+      "total": 593,
+      "counts": {
+        "ip_cidr": 593
+      },
+      "negative_masks": 0,
+      "excluded": 0,
+      "examples": [
+        "ip_cidr:102.132.112.0/24",
+        "ip_cidr:102.132.115.0/24",
+        "ip_cidr:102.132.116.0/23",
+        "ip_cidr:102.132.119.0/24",
+        "ip_cidr:102.132.120.0/23"
+      ],
+      "files": {
+        "srs": {
+          "path": "essential_ip.srs",
+          "sha256": "01d6807021f9a8bf861e2fff5eacc673f6e20d8c9ebdd76d07eec6e227d434c9",
+          "bytes": 2241
+        },
+        "lst": {
+          "path": "essential_ip.lst",
+          "sha256": "f6581974cbb670bbaeddd1d5c745a66d765cda7df4fa79c2edb6fac99ab92e49",
+          "bytes": 14857
+        },
+        "json": {
+          "path": "essential_ip.json",
+          "sha256": "26dba4e24b3908e67b8a321daaa0f07086396908b50b62737bff5e7b20438f83",
+          "bytes": 16711
+        }
+      }
+    },
+    "extended_ip": {
+      "title": "Extended IP — опционально",
+      "group": "Extended IP",
+      "sources": [
+        "refilter",
+        "antifilter",
+        "twitter"
+      ],
+      "input_counts": {
+        "ip_cidr": 14483
+      },
+      "input_unique": 14272,
+      "total": 11903,
+      "counts": {
+        "ip_cidr": 11903
+      },
+      "negative_masks": 0,
+      "excluded": 1799,
+      "examples": [
+        "ip_cidr:100.22.43.82/32",
+        "ip_cidr:100.22.76.5/32",
+        "ip_cidr:100.24.168.106/32",
+        "ip_cidr:100.24.208.97/32",
+        "ip_cidr:100.27.128.162/32"
+      ],
+      "files": {
+        "srs": {
+          "path": "extended_ip.srs",
+          "sha256": "c2427bc9ca7030c71bce4b3a7afbb9b1473251d585eafcd41e148020fdc207a4",
+          "bytes": 34785
+        },
+        "lst": {
+          "path": "extended_ip.lst",
+          "sha256": "5b423b639a3b2a16b9f369b06be2b76edb85306141fbfb049b144dafa39fd041",
+          "bytes": 298762
+        },
+        "json": {
+          "path": "extended_ip.json",
+          "sha256": "7dcfd191a061cb4e2fd1557e010f45d7895d9c398ed15aed8ac036a633ecef1d",
+          "bytes": 334546
+        }
+      }
+    }
+  },
+  "list_exact_overlap": {
+    "universal": {
+      "universal": 74138,
+      "youtube": 15,
+      "telegram": 13,
+      "discord": 22,
+      "ai_all": 102,
+      "meta": 11,
+      "whatsapp": 9,
+      "signal": 2,
+      "github": 1,
+      "opencode": 1,
+      "huggingface": 4,
+      "social": 14,
+      "media": 53,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "youtube": {
+      "universal": 15,
+      "youtube": 183,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "telegram": {
+      "universal": 13,
+      "youtube": 0,
+      "telegram": 27,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "discord": {
+      "universal": 22,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 29,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "ai_all": {
+      "universal": 102,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 456,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 3,
+      "opencode": 1,
+      "huggingface": 49,
+      "social": 0,
+      "media": 1,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "meta": {
+      "universal": 11,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 487,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "whatsapp": {
+      "universal": 9,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 9,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "signal": {
+      "universal": 2,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 6,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "github": {
+      "universal": 1,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 3,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 60,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "opencode": {
+      "universal": 1,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 1,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 1,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "huggingface": {
+      "universal": 4,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 49,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 49,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "social": {
+      "universal": 14,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 38,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "media": {
+      "universal": 53,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 1,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 117,
+      "essential_ip": 0,
+      "extended_ip": 0
+    },
+    "essential_ip": {
+      "universal": 0,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 593,
+      "extended_ip": 0
+    },
+    "extended_ip": {
+      "universal": 0,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0,
+      "essential_ip": 0,
+      "extended_ip": 11903
+    }
+  },
+  "positive_domain_coverage_ignoring_masks_and_regex": {
+    "universal": {
+      "universal": 74133,
+      "youtube": 15,
+      "telegram": 13,
+      "discord": 24,
+      "ai_all": 110,
+      "meta": 12,
+      "whatsapp": 9,
+      "signal": 2,
+      "github": 4,
+      "opencode": 1,
+      "huggingface": 5,
+      "social": 21,
+      "media": 58
+    },
+    "youtube": {
+      "universal": 18,
+      "youtube": 183,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "telegram": {
+      "universal": 13,
+      "youtube": 0,
+      "telegram": 27,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "discord": {
+      "universal": 24,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 29,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "ai_all": {
+      "universal": 111,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 455,
+      "meta": 2,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 6,
+      "opencode": 1,
+      "huggingface": 49,
+      "social": 1,
+      "media": 1
+    },
+    "meta": {
+      "universal": 11,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 487,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "whatsapp": {
+      "universal": 9,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 9,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "signal": {
+      "universal": 2,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 6,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "github": {
+      "universal": 2,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 4,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 59,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "opencode": {
+      "universal": 1,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 1,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 1,
+      "huggingface": 0,
+      "social": 0,
+      "media": 0
+    },
+    "huggingface": {
+      "universal": 4,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 49,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 49,
+      "social": 0,
+      "media": 0
+    },
+    "social": {
+      "universal": 14,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 0,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 38,
+      "media": 0
+    },
+    "media": {
+      "universal": 61,
+      "youtube": 0,
+      "telegram": 0,
+      "discord": 0,
+      "ai_all": 1,
+      "meta": 0,
+      "whatsapp": 0,
+      "signal": 0,
+      "github": 0,
+      "opencode": 0,
+      "huggingface": 0,
+      "social": 0,
+      "media": 117
+    }
+  },
+  "regional_exact_overlap": {
+    "russia_inside": {
+      "russia_inside": 73418,
+      "block": 785,
+      "geoblock": 1299,
+      "refilter": 72192,
+      "antifilter": 333
+    },
+    "block": {
+      "russia_inside": 785,
+      "block": 998,
+      "geoblock": 151,
+      "refilter": 762,
+      "antifilter": 389
+    },
+    "geoblock": {
+      "russia_inside": 1299,
+      "block": 151,
+      "geoblock": 1304,
+      "refilter": 149,
+      "antifilter": 84
+    },
+    "refilter": {
+      "russia_inside": 72192,
+      "block": 762,
+      "geoblock": 149,
+      "refilter": 86501,
+      "antifilter": 499
+    },
+    "antifilter": {
+      "russia_inside": 333,
+      "block": 389,
+      "geoblock": 84,
+      "refilter": 499,
+      "antifilter": 1230
+    }
+  },
+  "regional_domain_comparison": {
+    "counts": {
+      "russia_inside": 73308,
+      "block": 998,
+      "geoblock": 1194,
+      "refilter": 72849,
+      "antifilter": 419
+    },
+    "block_geoblock_union": 2041,
+    "block_geoblock_overlap": 151,
+    "block_geoblock_outside_russia_inside": 218,
+    "outside_russia_inside": {
+      "russia_inside": [],
+      "block": [
+        "domain_suffix:4pna.com",
+        "domain_suffix:7tv.io",
+        "domain_suffix:account.wbgames.com",
+        "domain_suffix:adminforge.de",
+        "domain_suffix:afcs.dellcdn.com",
+        "domain_suffix:aftermarket.schaeffler.com",
+        "domain_suffix:aftermarket.zf.com",
+        "domain_suffix:aistudio.google.com",
+        "domain_suffix:allegro.pl",
+        "domain_suffix:amx.com",
+        "domain_suffix:any.do",
+        "domain_suffix:api-dashboard.search.brave.com",
+        "domain_suffix:api.app.prod.grazie.aws.intellij.net",
+        "domain_suffix:api.home-connect.com",
+        "domain_suffix:api.radarr.video",
+        "domain_suffix:api.service-kp.com",
+        "domain_suffix:app.amplitude.com",
+        "domain_suffix:app.m3u.in",
+        "domain_suffix:app.paraswap.io",
+        "domain_suffix:app.zerossl.com",
+        "domain_suffix:archive.ph",
+        "domain_suffix:artifacts.elastic.co",
+        "domain_suffix:as6723.net",
+        "domain_suffix:atv4.dnskp.cc",
+        "domain_suffix:audiobookbay.lu",
+        "domain_suffix:bard.google.com",
+        "domain_suffix:bcbits.com",
+        "domain_suffix:booth.pm",
+        "domain_suffix:botnadzor.org",
+        "domain_suffix:bufferbloat.net",
+        "domain_suffix:builds.parsec.app",
+        "domain_suffix:cbilling.eu",
+        "domain_suffix:cbilling.vip",
+        "domain_suffix:cdnbunny.org",
+        "domain_suffix:charhub.io",
+        "domain_suffix:chatgpt.livekit.cloud",
+        "domain_suffix:chesscomfiles.com",
+        "domain_suffix:ciscobinary.openh264.org",
+        "domain_suffix:cloud.mongodb.com",
+        "domain_suffix:cloudtorrents.com",
+        "domain_suffix:codelinaro.org",
+        "domain_suffix:coinpayments.net",
+        "domain_suffix:coinsbee.com",
+        "domain_suffix:coldfilm.city",
+        "domain_suffix:coldfilm.ink",
+        "domain_suffix:coldfilm.xyz",
+        "domain_suffix:copilot-proxy.githubusercontent.com",
+        "domain_suffix:copilot-telemetry.githubusercontent.com",
+        "domain_suffix:copilot.microsoft.com",
+        "domain_suffix:coursera.org",
+        "domain_suffix:d.docs.live.net",
+        "domain_suffix:data-cdn.mbamupdates.com",
+        "domain_suffix:deckbrew.xyz",
+        "domain_suffix:decrypt.day",
+        "domain_suffix:digash.live",
+        "domain_suffix:discord-attachments-uploads-prd.storage.googleapis.com",
+        "domain_suffix:docker.elastic.co",
+        "domain_suffix:documentation.meraki.com",
+        "domain_suffix:download.qt.io",
+        "domain_suffix:download.screamingfrog.co.uk",
+        "domain_suffix:dub.sh",
+        "domain_suffix:edge.microsoft.com",
+        "domain_suffix:edgeservices.bing.com",
+        "domain_suffix:ef.com",
+        "domain_suffix:ef.edu",
+        "domain_suffix:eggertspiele.de",
+        "domain_suffix:everand.com",
+        "domain_suffix:f95-zone.to",
+        "domain_suffix:fast-torrent.club",
+        "domain_suffix:filmitorrent.net",
+        "domain_suffix:filmix.ac",
+        "domain_suffix:filmix.day",
+        "domain_suffix:filmix.fan",
+        "domain_suffix:filmix.fm",
+        "domain_suffix:filmix.la",
+        "domain_suffix:flibusta.net",
+        "domain_suffix:forum.netgate.com",
+        "domain_suffix:forum.ru-board.com",
+        "domain_suffix:gallery.zetalliance.org",
+        "domain_suffix:gamedistribution.com",
+        "domain_suffix:gamesrepack.com",
+        "domain_suffix:gemini.google.com",
+        "domain_suffix:ghostrc.game.idtech.services",
+        "domain_suffix:git.new",
+        "domain_suffix:gllto.glpals.com",
+        "domain_suffix:gonitro.com",
+        "domain_suffix:gr-assets.com",
+        "domain_suffix:hackernoon.com",
+        "domain_suffix:hackmd.io",
+        "domain_suffix:halooglasi.com",
+        "domain_suffix:hdstudio.org",
+        "domain_suffix:host.livekit.cloud",
+        "domain_suffix:i.4pda.ws",
+        "domain_suffix:iditelesombase.org",
+        "domain_suffix:ign.com",
+        "domain_suffix:incy.cc",
+        "domain_suffix:indiehackers.com",
+        "domain_suffix:insearch.site",
+        "domain_suffix:interactivebrokers.co.uk",
+        "domain_suffix:k1-api.wbagora.com",
+        "domain_suffix:kilo.ai",
+        "domain_suffix:kilocode.ai",
+        "domain_suffix:kinogo.uk",
+        "domain_suffix:kinopub.me",
+        "domain_suffix:kinozal.guru",
+        "domain_suffix:kinozaltv.life",
+        "domain_suffix:kupujemprodajem.com",
+        "domain_suffix:kym-cdn.com",
+        "domain_suffix:le-production.tv",
+        "domain_suffix:licdn.com",
+        "domain_suffix:lingq.com",
+        "domain_suffix:login.amd.com",
+        "domain_suffix:lostfilm.download",
+        "domain_suffix:lostfilm.tw",
+        "domain_suffix:lostfilm.uno",
+        "domain_suffix:lostfilmtv2.site",
+        "domain_suffix:lucid.app",
+        "domain_suffix:mashable.com",
+        "domain_suffix:master.qt.io",
+        "domain_suffix:mega.co.nz",
+        "domain_suffix:metallica-api.wbagora.com",
+        "domain_suffix:mobile.events.data.microsoft.com",
+        "domain_suffix:monolisa.dev",
+        "domain_suffix:more.fm",
+        "domain_suffix:myworld-portal.leica-geosystems.com",
+        "domain_suffix:news.google.com",
+        "domain_suffix:nhl.com",
+        "domain_suffix:nippon.com",
+        "domain_suffix:nnmstatic.win",
+        "domain_suffix:notebooklm.google.com",
+        "domain_suffix:novaline.fm",
+        "domain_suffix:okx.com",
+        "domain_suffix:opensea.io",
+        "domain_suffix:opentrackr.org",
+        "domain_suffix:openwrt.wk.cz",
+        "domain_suffix:os.mbed.com",
+        "domain_suffix:packages.gitlab.com",
+        "domain_suffix:path3.xtracloud.net",
+        "domain_suffix:piratbit.top",
+        "domain_suffix:polymarket.com",
+        "domain_suffix:primevue.org",
+        "domain_suffix:privatekeys.pw",
+        "domain_suffix:prod-network-api.wbagora.com",
+        "domain_suffix:prostovpn.org",
+        "domain_suffix:pvpessence.com",
+        "domain_suffix:radarr.servarr.com",
+        "domain_suffix:radiojar.com",
+        "domain_suffix:releases.hashicorp.com",
+        "domain_suffix:render-state.to",
+        "domain_suffix:rf.dobrochan.net",
+        "domain_suffix:rpm.grafana.com",
+        "domain_suffix:ru.bellingcat.com",
+        "domain_suffix:ru.iherb.com",
+        "domain_suffix:ru.krymr.com",
+        "domain_suffix:rublacklist.net",
+        "domain_suffix:rutracker.cc",
+        "domain_suffix:sci-hub.se",
+        "domain_suffix:scrollrevealjs.org",
+        "domain_suffix:scryde.io",
+        "domain_suffix:scryde.world",
+        "domain_suffix:siemens-home.bsh-group.com",
+        "domain_suffix:simplex.chat",
+        "domain_suffix:simplex.im",
+        "domain_suffix:simplix.info",
+        "domain_suffix:snap-storage-cdn.l.google.com",
+        "domain_suffix:software-static.download.prss.microsoft.com",
+        "domain_suffix:soundcloud.cloud",
+        "domain_suffix:startpage.com",
+        "domain_suffix:static.lostfilm.top",
+        "domain_suffix:statology.org",
+        "domain_suffix:supersliv.biz",
+        "domain_suffix:support.cambiumnetworks.com",
+        "domain_suffix:support.ruckuswireless.com",
+        "domain_suffix:sydney.bing.com",
+        "domain_suffix:temu.com",
+        "domain_suffix:thetvdb.com",
+        "domain_suffix:tokenized.play.google.com",
+        "domain_suffix:trellix.com",
+        "domain_suffix:trueblackmetalradio.com",
+        "domain_suffix:turn.livekit.cloud",
+        "domain_suffix:tuta.io",
+        "domain_suffix:tvdevinfo.com",
+        "domain_suffix:twin.me",
+        "domain_suffix:twinlife-systems.com",
+        "domain_suffix:twinme.com",
+        "domain_suffix:ukrtelcdn.net",
+        "domain_suffix:urlr.me",
+        "domain_suffix:visualcapitalist.com",
+        "domain_suffix:vpnlove.me",
+        "domain_suffix:weblance.com.ua",
+        "domain_suffix:webmd.com",
+        "domain_suffix:webtoons.com",
+        "domain_suffix:wide-youtube.l.google.com",
+        "domain_suffix:wiki.fextralife.com",
+        "domain_suffix:windows10spotlight.com",
+        "domain_suffix:www.analog.com",
+        "domain_suffix:www.currenttime.tv",
+        "domain_suffix:www.hrw.org",
+        "domain_suffix:www.jabra.com",
+        "domain_suffix:www.kavkazr.com",
+        "domain_suffix:www.microchip.com",
+        "domain_suffix:www.mongodb.com",
+        "domain_suffix:www.qualcomm.com",
+        "domain_suffix:www.stalker2.com",
+        "domain_suffix:www.the-village.ru",
+        "domain_suffix:www.ti.com",
+        "domain_suffix:xsts.auth.xboxlive.com",
+        "domain_suffix:youtube-ui.l.google.com",
+        "domain_suffix:youtube.googleapis.com",
+        "domain_suffix:youtubeembeddedplayer.googleapis.com",
+        "domain_suffix:youtubei.googleapis.com",
+        "domain_suffix:yt-video-upload.l.google.com",
+        "domain_suffix:zbigz.com"
+      ],
+      "geoblock": [
+        "domain_suffix:grok.x.com",
+        "domain_suffix:joyreactor.cc",
+        "domain_suffix:lf16-pkgcdn.pitaya-clientai.com",
+        "domain_suffix:lf19-pkgcdn.pitaya-clientai.com",
+        "domain_suffix:windsurf.com"
+      ],
+      "refilter": [
+        "domain_suffix:06153.com.ua",
+        "domain_suffix:0619.com.ua",
+        "domain_suffix:06274.com.ua",
+        "domain_suffix:06277.com.ua",
+        "domain_suffix:10musa.com.ua",
+        "domain_suffix:1540.com.ua",
+        "domain_suffix:1news.com.ua",
+        "domain_suffix:1newsone.com.ua",
+        "domain_suffix:1stolica.com.ua",
+        "domain_suffix:2hp.com.ua",
+        "domain_suffix:33secundy.com.ua",
+        "domain_suffix:49000.com.ua",
+        "domain_suffix:4club.com.ua",
+        "domain_suffix:4media.com.ua",
+        "domain_suffix:4studio.com.ua",
+        "domain_suffix:5692.com.ua",
+        "domain_suffix:619.com.ua",
+        "domain_suffix:6264.com.ua",
+        "domain_suffix:7kanal.com.ua",
+        "domain_suffix:academicset.com.ua",
+        "domain_suffix:acat-latona.com.ua",
+        "domain_suffix:account.wbgames.com",
+        "domain_suffix:accounts.google.com",
+        "domain_suffix:afcs.dellcdn.com",
+        "domain_suffix:aftermarket.schaeffler.com",
+        "domain_suffix:aftermarket.zf.com",
+        "domain_suffix:agressor.com.ua",
+        "domain_suffix:agropcheloprom.com.ua",
+        "domain_suffix:agrosmart.com.ua",
+        "domain_suffix:air-up.com.ua",
+        "domain_suffix:aistudio.google.com",
+        "domain_suffix:akcenty.com.ua",
+        "domain_suffix:akhz.com.ua",
+        "domain_suffix:alefstartup.com.ua",
+        "domain_suffix:alexbrey.com.ua",
+        "domain_suffix:alice.co.nz",
+        "domain_suffix:amias.com.ua",
+        "domain_suffix:amigo-tours.com.ua",
+        "domain_suffix:amocrm.com.ua",
+        "domain_suffix:amore-pizza.com.ua",
+        "domain_suffix:anonymity.com.ua",
+        "domain_suffix:antena.com.ua",
+        "domain_suffix:antikor.com.ua",
+        "domain_suffix:antiquegallery.com.ua",
+        "domain_suffix:antwerpen.com.ua",
+        "domain_suffix:api-dashboard.search.brave.com",
+        "domain_suffix:api.app.prod.grazie.aws.intellij.net",
+        "domain_suffix:api.home-connect.com",
+        "domain_suffix:api.radarr.video",
+        "domain_suffix:apostrophe.com.ua",
+        "domain_suffix:app.m3u.in",
+        "domain_suffix:app.paraswap.io",
+        "domain_suffix:app.zerossl.com",
+        "domain_suffix:apricot.com.ua",
+        "domain_suffix:arenda-samoleta.com.ua",
+        "domain_suffix:armyfm.com.ua",
+        "domain_suffix:armyinform.com.ua",
+        "domain_suffix:armysos.com.ua",
+        "domain_suffix:artifacts.elastic.co",
+        "domain_suffix:aspi.com.ua",
+        "domain_suffix:audioknigi.com.ua",
+        "domain_suffix:autel-ukraine.com.ua",
+        "domain_suffix:autoconsulting.com.ua",
+        "domain_suffix:autodaily.com.ua",
+        "domain_suffix:autotechsale.com.ua",
+        "domain_suffix:autovideo.com.ua",
+        "domain_suffix:aviasales.com.ua",
+        "domain_suffix:aws.amazon.com",
+        "domain_suffix:axicorp.force.com",
+        "domain_suffix:axiomplus.com.ua",
+        "domain_suffix:azena.co.nz",
+        "domain_suffix:bags-gallery.com.ua",
+        "domain_suffix:bahmut1571.com.ua",
+        "domain_suffix:bard.google.com",
+        "domain_suffix:bereginyafolk.com.ua",
+        "domain_suffix:best-watch.com.ua",
+        "domain_suffix:bhub.com.ua",
+        "domain_suffix:bigkyiv.com.ua",
+        "domain_suffix:billybong.com.ua",
+        "domain_suffix:bizlit.com.ua",
+        "domain_suffix:blanket.com.ua",
+        "domain_suffix:bongstar.com.ua",
+        "domain_suffix:book-ye.com.ua",
+        "domain_suffix:bookofra.com.ua",
+        "domain_suffix:booksonline.com.ua",
+        "domain_suffix:brandwatches.com.ua",
+        "domain_suffix:branham.com.ua",
+        "domain_suffix:brotherhoodfund.com.ua",
+        "domain_suffix:brusylivska-gromada.gov.ua",
+        "domain_suffix:bucha.com.ua",
+        "domain_suffix:buchanska-rda.gov.ua",
+        "domain_suffix:buhgalter.com.ua",
+        "domain_suffix:builds.parsec.app",
+        "domain_suffix:bukinfo.com.ua",
+        "domain_suffix:bulvar.com.ua",
+        "domain_suffix:buvrpb.davr.gov.ua",
+        "domain_suffix:cablecompany.com.ua",
+        "domain_suffix:cakesart.com.ua",
+        "domain_suffix:caribbean.com.ua",
+        "domain_suffix:cdn.fbsbx.com",
+        "domain_suffix:charity-ukrbusiness.com.ua",
+        "domain_suffix:chatgpt.livekit.cloud",
+        "domain_suffix:cheline.com.ua",
+        "domain_suffix:ciscobinary.openh264.org",
+        "domain_suffix:cloud.mongodb.com",
+        "domain_suffix:cloudfall.com.ua",
+        "domain_suffix:cloudshop.com.ua",
+        "domain_suffix:cn.com.ua",
+        "domain_suffix:cobramag.com.ua",
+        "domain_suffix:cobrashop.com.ua",
+        "domain_suffix:codes.com.ua",
+        "domain_suffix:commons.com.ua",
+        "domain_suffix:competition.com.ua",
+        "domain_suffix:connect.com.ua",
+        "domain_suffix:console.cloud.google.com",
+        "domain_suffix:cookinghub.com.ua",
+        "domain_suffix:copilot.microsoft.com",
+        "domain_suffix:cosmolot.com.ua",
+        "domain_suffix:cosmolot24.com.ua",
+        "domain_suffix:cp12.nevsepic.com.ua",
+        "domain_suffix:cripo.com.ua",
+        "domain_suffix:cyberarmy.com.ua",
+        "domain_suffix:d.docs.live.net",
+        "domain_suffix:daily.com.ua",
+        "domain_suffix:davidon.com.ua",
+        "domain_suffix:daybyday.com.ua",
+        "domain_suffix:deltasonic.com.ua",
+        "domain_suffix:denzadnem.com.ua",
+        "domain_suffix:dess.gov.ua",
+        "domain_suffix:deyev.com.ua",
+        "domain_suffix:diagen.com.ua",
+        "domain_suffix:diamond-project.com.ua",
+        "domain_suffix:discontimo.com.ua",
+        "domain_suffix:discord-attachments-uploads-prd.storage.googleapis.com",
+        "domain_suffix:dishe.com.ua",
+        "domain_suffix:dn.gov.ua",
+        "domain_suffix:dneprnews.com.ua",
+        "domain_suffix:dnpr.com.ua",
+        "domain_suffix:dobrepole.com.ua",
+        "domain_suffix:docfilms.com.ua",
+        "domain_suffix:docker.elastic.co",
+        "domain_suffix:documentation.meraki.com",
+        "domain_suffix:dokaz.gov.ua",
+        "domain_suffix:domanoff.com.ua",
+        "domain_suffix:domforum.com.ua",
+        "domain_suffix:dopfrontu.com.ua",
+        "domain_suffix:doska-obyava.com.ua",
+        "domain_suffix:dostyp.com.ua",
+        "domain_suffix:dosye.com.ua",
+        "domain_suffix:download.screamingfrog.co.uk",
+        "domain_suffix:dozor.com.ua",
+        "domain_suffix:dpchas.com.ua",
+        "domain_suffix:dpsu.gov.ua",
+        "domain_suffix:drohobych-rda.gov.ua",
+        "domain_suffix:dropmefiles.com.ua",
+        "domain_suffix:dublin.com.ua",
+        "domain_suffix:duda.com.ua",
+        "domain_suffix:dveri.com.ua",
+        "domain_suffix:eam.com.ua",
+        "domain_suffix:easylist-downloads.adblockplus.org",
+        "domain_suffix:econom-ia.com.ua",
+        "domain_suffix:ecopolitic.com.ua",
+        "domain_suffix:edge.microsoft.com",
+        "domain_suffix:edgeservices.bing.com",
+        "domain_suffix:elements.envato.com",
+        "domain_suffix:emporium.com.ua",
+        "domain_suffix:energoatom.com.ua",
+        "domain_suffix:eplus.com.ua",
+        "domain_suffix:epochtimes.com.ua",
+        "domain_suffix:epravda.com.ua",
+        "domain_suffix:eratv.com.ua",
+        "domain_suffix:eson.com.ua",
+        "domain_suffix:esportconf.com.ua",
+        "domain_suffix:esu.com.ua",
+        "domain_suffix:eurowoman.com.ua",
+        "domain_suffix:eve-audio.com.ua",
+        "domain_suffix:ex.com.ua",
+        "domain_suffix:expert.com.ua",
+        "domain_suffix:extraload.com.ua",
+        "domain_suffix:fakty.com.ua",
+        "domain_suffix:faleristika.com.ua",
+        "domain_suffix:familyservice.com.ua",
+        "domain_suffix:fartlek.com.ua",
+        "domain_suffix:feodom.com.ua",
+        "domain_suffix:finenews.com.ua",
+        "domain_suffix:finiko.com.ua",
+        "domain_suffix:firstlegal.com.ua",
+        "domain_suffix:firstregion.com.ua",
+        "domain_suffix:fishguide.com.ua",
+        "domain_suffix:fito-life.com.ua",
+        "domain_suffix:flagmaster.com.ua",
+        "domain_suffix:folkfront.com.ua",
+        "domain_suffix:fontec.com.ua",
+        "domain_suffix:forukrainiansoldiers.com.ua",
+        "domain_suffix:forum.antiraid.com.ua",
+        "domain_suffix:forum.geely-club.com.ua",
+        "domain_suffix:forum.motilek.com.ua",
+        "domain_suffix:forum.netgate.com",
+        "domain_suffix:freeradio.com.ua",
+        "domain_suffix:freerate.com.ua",
+        "domain_suffix:freshstudio.com.ua",
+        "domain_suffix:galinfo.com.ua",
+        "domain_suffix:gallery.zetalliance.org",
+        "domain_suffix:ganga.com.ua",
+        "domain_suffix:garvis.com.ua",
+        "domain_suffix:gdzshka.com.ua",
+        "domain_suffix:gemini.google.com",
+        "domain_suffix:gerus.com.ua",
+        "domain_suffix:ghall.com.ua",
+        "domain_suffix:ghostrc.game.idtech.services",
+        "domain_suffix:gl.quizgen.com.ua",
+        "domain_suffix:gllto.glpals.com",
+        "domain_suffix:gog.com.ua",
+        "domain_suffix:golos.com.ua",
+        "domain_suffix:golosinfo.com.ua",
+        "domain_suffix:golubaya-volna.com.ua",
+        "domain_suffix:goodsnus.com.ua",
+        "domain_suffix:gordonshop.com.ua",
+        "domain_suffix:gorozhanin.com.ua",
+        "domain_suffix:gorsovet.com.ua",
+        "domain_suffix:gsminfo.com.ua",
+        "domain_suffix:gur.gov.ua",
+        "domain_suffix:gzpt.com.ua",
+        "domain_suffix:hatria.com.ua",
+        "domain_suffix:heforshecongress2019.com.ua",
+        "domain_suffix:help-candidates.com.ua",
+        "domain_suffix:helpvolunteer.com.ua",
+        "domain_suffix:hoche.com.ua",
+        "domain_suffix:host.livekit.cloud",
+        "domain_suffix:hostiko.com.ua",
+        "domain_suffix:hotskills.com.ua",
+        "domain_suffix:hottey.com.ua",
+        "domain_suffix:housedecore.com.ua",
+        "domain_suffix:hozpravo.com.ua",
+        "domain_suffix:hyser.com.ua",
+        "domain_suffix:i.scdn.co",
+        "domain_suffix:igate.com.ua",
+        "domain_suffix:ikapusta.com.ua",
+        "domain_suffix:imidge.com.ua",
+        "domain_suffix:impactmedia.com.ua",
+        "domain_suffix:india-export.com.ua",
+        "domain_suffix:indiaexport.com.ua",
+        "domain_suffix:infant-shop.com.ua",
+        "domain_suffix:infonavigator.com.ua",
+        "domain_suffix:inked.com.ua",
+        "domain_suffix:instantmessaging-pa.googleapis.com",
+        "domain_suffix:intelcenter.com.ua",
+        "domain_suffix:interfax.com.ua",
+        "domain_suffix:interteam.com.ua",
+        "domain_suffix:inventure.com.ua",
+        "domain_suffix:ipiend.gov.ua",
+        "domain_suffix:irbis-nbuv.gov.ua",
+        "domain_suffix:irshansk-rada.com.ua",
+        "domain_suffix:is-matras.com.ua",
+        "domain_suffix:it-institute.com.ua",
+        "domain_suffix:itarmy.com.ua",
+        "domain_suffix:itnet.com.ua",
+        "domain_suffix:ivankiv.com.ua",
+        "domain_suffix:iz.com.ua",
+        "domain_suffix:izmailvechernii.com.ua",
+        "domain_suffix:jay.com.ua",
+        "domain_suffix:jerusalem2017.com.ua",
+        "domain_suffix:jobsukraine.com.ua",
+        "domain_suffix:k-z.com.ua",
+        "domain_suffix:k1-api.wbagora.com",
+        "domain_suffix:kajan.com.ua",
+        "domain_suffix:kam-pod.gov.ua",
+        "domain_suffix:karachun.com.ua",
+        "domain_suffix:keklik.com.ua",
+        "domain_suffix:kharkivoda.gov.ua",
+        "domain_suffix:khm.gov.ua",
+        "domain_suffix:khmelnytsky.com.ua",
+        "domain_suffix:khoda.gov.ua",
+        "domain_suffix:kidstaff.com.ua",
+        "domain_suffix:kiev.com.ua",
+        "domain_suffix:kievpost.com.ua",
+        "domain_suffix:kievvlast.com.ua",
+        "domain_suffix:kinderpoint.com.ua",
+        "domain_suffix:kliker.com.ua",
+        "domain_suffix:kmu.gov.ua",
+        "domain_suffix:knigosklad.com.ua",
+        "domain_suffix:kochegarka.com.ua",
+        "domain_suffix:kod-zdorovia.com.ua",
+        "domain_suffix:kolrada.gov.ua",
+        "domain_suffix:kondishop.com.ua",
+        "domain_suffix:konstrada.gov.ua",
+        "domain_suffix:kopis.com.ua",
+        "domain_suffix:kurs.com.ua",
+        "domain_suffix:kv.com.ua",
+        "domain_suffix:kvartiraarenda.com.ua",
+        "domain_suffix:kyiv-future.com.ua",
+        "domain_suffix:kyivstardance.com.ua",
+        "domain_suffix:kyprianou.com.ua",
+        "domain_suffix:labelle.com.ua",
+        "domain_suffix:lemberg-kaviar.com.ua",
+        "domain_suffix:leva.com.ua",
+        "domain_suffix:lexinform.com.ua",
+        "domain_suffix:lgbt.com.ua",
+        "domain_suffix:life-t.com.ua",
+        "domain_suffix:lifecity.com.ua",
+        "domain_suffix:lifedon.com.ua",
+        "domain_suffix:liga-t.com.ua",
+        "domain_suffix:lita.com.ua",
+        "domain_suffix:litaly.com.ua",
+        "domain_suffix:litsa.com.ua",
+        "domain_suffix:living-democracy.com.ua",
+        "domain_suffix:login.amd.com",
+        "domain_suffix:loveread.com.ua",
+        "domain_suffix:lyagushonok.com.ua",
+        "domain_suffix:m-merydian.com.ua",
+        "domain_suffix:mahala.com.ua",
+        "domain_suffix:maroder.com.ua",
+        "domain_suffix:mashyna.com.ua",
+        "domain_suffix:master-studio.com.ua",
+        "domain_suffix:master.qt.io",
+        "domain_suffix:matras-sklad.com.ua",
+        "domain_suffix:matrix-client.matrix.org",
+        "domain_suffix:maxfish.com.ua",
+        "domain_suffix:maxximum.com.ua",
+        "domain_suffix:mayak3.com.ua",
+        "domain_suffix:mayday.com.ua",
+        "domain_suffix:mbfs.com.ua",
+        "domain_suffix:medianova.com.ua",
+        "domain_suffix:mediaua.com.ua",
+        "domain_suffix:medvejatnik.com.ua",
+        "domain_suffix:meet.google.com",
+        "domain_suffix:mega.co.nz",
+        "domain_suffix:metallica-api.wbagora.com",
+        "domain_suffix:mfa.gov.ua",
+        "domain_suffix:mida-online.com.ua",
+        "domain_suffix:mig.com.ua",
+        "domain_suffix:mila-ni.com.ua",
+        "domain_suffix:mindbox.com.ua",
+        "domain_suffix:minfin.com.ua",
+        "domain_suffix:mir-knigi.com.ua",
+        "domain_suffix:mirco.com.ua",
+        "domain_suffix:missmillion.com.ua",
+        "domain_suffix:mistoboyarka.gov.ua",
+        "domain_suffix:mobile.events.data.microsoft.com",
+        "domain_suffix:modafinilcat.com.ua",
+        "domain_suffix:modnamayka.com.ua",
+        "domain_suffix:monitex.com.ua",
+        "domain_suffix:motorostroitel.com.ua",
+        "domain_suffix:mouline-opt.com.ua",
+        "domain_suffix:moz.gov.ua",
+        "domain_suffix:mva.gov.ua",
+        "domain_suffix:mydndz.com.ua",
+        "domain_suffix:mymetall.com.ua",
+        "domain_suffix:myvin.com.ua",
+        "domain_suffix:myworld-portal.leica-geosystems.com",
+        "domain_suffix:nadrda.gov.ua",
+        "domain_suffix:narscars.com.ua",
+        "domain_suffix:nastroenie.com.ua",
+        "domain_suffix:naurok.com.ua",
+        "domain_suffix:nazk.gov.ua",
+        "domain_suffix:nbnews.com.ua",
+        "domain_suffix:neodimmag.com.ua",
+        "domain_suffix:nevsedoma.com.ua",
+        "domain_suffix:new-s.com.ua",
+        "domain_suffix:news.google.com",
+        "domain_suffix:news.ukrainci.com.ua",
+        "domain_suffix:newsmakers.com.ua",
+        "domain_suffix:newsme.com.ua",
+        "domain_suffix:newssky.com.ua",
+        "domain_suffix:nikolaevka.com.ua",
+        "domain_suffix:nikolaevnews.com.ua",
+        "domain_suffix:nikpravda.com.ua",
+        "domain_suffix:notebooklm.google.com",
+        "domain_suffix:novoborivska-gromada.gov.ua",
+        "domain_suffix:nr2.com.ua",
+        "domain_suffix:ntidea.com.ua",
+        "domain_suffix:nubuck.com.ua",
+        "domain_suffix:numizmat.com.ua",
+        "domain_suffix:nvip.com.ua",
+        "domain_suffix:nw.com.ua",
+        "domain_suffix:oborona24.com.ua",
+        "domain_suffix:ocheretynska-gromada.gov.ua",
+        "domain_suffix:odnogrupniki.com.ua",
+        "domain_suffix:ogosex.com.ua",
+        "domain_suffix:oleksienko.com.ua",
+        "domain_suffix:olgavasilyuk.com.ua",
+        "domain_suffix:on-device.com.ua",
+        "domain_suffix:openwrt.wk.cz",
+        "domain_suffix:oruzeyka.com.ua",
+        "domain_suffix:os.mbed.com",
+        "domain_suffix:otkroem.com.ua",
+        "domain_suffix:outdoorstyle.com.ua",
+        "domain_suffix:oversea-shopping.com.ua",
+        "domain_suffix:ovrucka-gromada.gov.ua",
+        "domain_suffix:packages.gitlab.com",
+        "domain_suffix:pafilia.com.ua",
+        "domain_suffix:path3.xtracloud.net",
+        "domain_suffix:patrons.com.ua",
+        "domain_suffix:pellet-burners.com.ua",
+        "domain_suffix:pellet.com.ua",
+        "domain_suffix:perenio.com.ua",
+        "domain_suffix:perevodoff.com.ua",
+        "domain_suffix:pershij.com.ua",
+        "domain_suffix:pidbirka.com.ua",
+        "domain_suffix:pikvik.com.ua",
+        "domain_suffix:pivdennamiska-gromada.gov.ua",
+        "domain_suffix:pivdenukraine.com.ua",
+        "domain_suffix:pixelsolutions.com.ua",
+        "domain_suffix:pl.com.ua",
+        "domain_suffix:play.google.com",
+        "domain_suffix:pm.com.ua",
+        "domain_suffix:politica.com.ua",
+        "domain_suffix:politinfo.com.ua",
+        "domain_suffix:politnews.com.ua",
+        "domain_suffix:poltavawave.com.ua",
+        "domain_suffix:pony-visa.com.ua",
+        "domain_suffix:povin.com.ua",
+        "domain_suffix:pozitciya.com.ua",
+        "domain_suffix:praporec.com.ua",
+        "domain_suffix:pravda.com.ua",
+        "domain_suffix:press-express.com.ua",
+        "domain_suffix:pricel.com.ua",
+        "domain_suffix:prikhodko.com.ua",
+        "domain_suffix:pro-vincia.com.ua",
+        "domain_suffix:prod-network-api.wbagora.com",
+        "domain_suffix:progress-stroy.com.ua",
+        "domain_suffix:proshokino.com.ua",
+        "domain_suffix:prostomayki.com.ua",
+        "domain_suffix:prostozags.com.ua",
+        "domain_suffix:prosublim.com.ua",
+        "domain_suffix:provokator.com.ua",
+        "domain_suffix:prportal.com.ua",
+        "domain_suffix:ps-if.webnode.com.ua",
+        "domain_suffix:qha.com.ua",
+        "domain_suffix:quran.com.ua",
+        "domain_suffix:rada2014.com.ua",
+        "domain_suffix:radarr.servarr.com",
+        "domain_suffix:radioera.com.ua",
+        "domain_suffix:radiopyatnica.com.ua",
+        "domain_suffix:rasec.com.ua",
+        "domain_suffix:realgazeta.com.ua",
+        "domain_suffix:redpost.com.ua",
+        "domain_suffix:reem.com.ua",
+        "domain_suffix:release-dance.com.ua",
+        "domain_suffix:releases.hashicorp.com",
+        "domain_suffix:remont-tehniki-na-domy.com.ua",
+        "domain_suffix:republic.com.ua",
+        "domain_suffix:restartsp.com.ua",
+        "domain_suffix:ridar.com.ua",
+        "domain_suffix:rnbo.gov.ua",
+        "domain_suffix:robo4ip.com.ua",
+        "domain_suffix:rocksad.com.ua",
+        "domain_suffix:rozetka.com.ua",
+        "domain_suffix:ru.iherb.com",
+        "domain_suffix:ru.scribd.com",
+        "domain_suffix:ru.wix.com",
+        "domain_suffix:rubovod.com.ua",
+        "domain_suffix:rupor.com.ua",
+        "domain_suffix:rybolov-yuga.com.ua",
+        "domain_suffix:salmon.com.ua",
+        "domain_suffix:samokrutka.com.ua",
+        "domain_suffix:sbou.com.ua",
+        "domain_suffix:script.google.com",
+        "domain_suffix:seoinar.com.ua",
+        "domain_suffix:setesnasti.com.ua",
+        "domain_suffix:sfy.com.ua",
+        "domain_suffix:sharatoys.com.ua",
+        "domain_suffix:shepetivka.com.ua",
+        "domain_suffix:shkura.com.ua",
+        "domain_suffix:shmotto.com.ua",
+        "domain_suffix:shop-opt.com.ua",
+        "domain_suffix:shop-paradise.com.ua",
+        "domain_suffix:shopogolic-outlet.com.ua",
+        "domain_suffix:shpion.com.ua",
+        "domain_suffix:shtolnya.com.ua",
+        "domain_suffix:simya.com.ua",
+        "domain_suffix:siver.com.ua",
+        "domain_suffix:skeptik.com.ua",
+        "domain_suffix:smokstar.com.ua",
+        "domain_suffix:smorrebrod.com.ua",
+        "domain_suffix:snap-storage-cdn.l.google.com",
+        "domain_suffix:snus-go.com.ua",
+        "domain_suffix:snustop.com.ua",
+        "domain_suffix:sobitie.com.ua",
+        "domain_suffix:sobor.com.ua",
+        "domain_suffix:socialimpactaward.com.ua",
+        "domain_suffix:sof-dak.com.ua",
+        "domain_suffix:softportal.com.ua",
+        "domain_suffix:software-static.download.prss.microsoft.com",
+        "domain_suffix:sonea.com.ua",
+        "domain_suffix:sovat.com.ua",
+        "domain_suffix:speedcubing.com.ua",
+        "domain_suffix:spion-market.com.ua",
+        "domain_suffix:sq.com.ua",
+        "domain_suffix:ssu.gov.ua",
+        "domain_suffix:st.kinovod.net",
+        "domain_suffix:stakanopt.com.ua",
+        "domain_suffix:stalenergo.com.ua",
+        "domain_suffix:standwithukraine.com.ua",
+        "domain_suffix:steering.com.ua",
+        "domain_suffix:stickeryouwant.com.ua",
+        "domain_suffix:stolyca.com.ua",
+        "domain_suffix:successhistory.com.ua",
+        "domain_suffix:support.cambiumnetworks.com",
+        "domain_suffix:support.ruckuswireless.com",
+        "domain_suffix:svagor.com.ua",
+        "domain_suffix:swiss-watch.com.ua",
+        "domain_suffix:sylnaukraina.com.ua",
+        "domain_suffix:symvolika.com.ua",
+        "domain_suffix:szru.gov.ua",
+        "domain_suffix:tax-refund.com.ua",
+        "domain_suffix:taxc.com.ua",
+        "domain_suffix:technosilaplus.com.ua",
+        "domain_suffix:tehnopolis.com.ua",
+        "domain_suffix:telecom-summit.com.ua",
+        "domain_suffix:telegraf.com.ua",
+        "domain_suffix:teleskopu.com.ua",
+        "domain_suffix:termalstar.com.ua",
+        "domain_suffix:the-cult.com.ua",
+        "domain_suffix:theatreyalta.com.ua",
+        "domain_suffix:thebuchacity.com.ua",
+        "domain_suffix:tmcinfo.com.ua",
+        "domain_suffix:torrentsland.com.ua",
+        "domain_suffix:tribun.com.ua",
+        "domain_suffix:turn.livekit.cloud",
+        "domain_suffix:twnews.com.ua",
+        "domain_suffix:u-dacha.com.ua",
+        "domain_suffix:u-news.com.ua",
+        "domain_suffix:u24.gov.ua",
+        "domain_suffix:ua-story.com.ua",
+        "domain_suffix:ua007.com.ua",
+        "domain_suffix:ua1.com.ua",
+        "domain_suffix:uhty.com.ua",
+        "domain_suffix:uinp.gov.ua",
+        "domain_suffix:ukr-life.com.ua",
+        "domain_suffix:ukrain.com.ua",
+        "domain_suffix:ukrainatoday.com.ua",
+        "domain_suffix:ukraine-elections.com.ua",
+        "domain_suffix:ukraine-today.com.ua",
+        "domain_suffix:ukraineconsulting.com.ua",
+        "domain_suffix:ukrfashion.com.ua",
+        "domain_suffix:ukrgo.com.ua",
+        "domain_suffix:ukrms.com.ua",
+        "domain_suffix:ukrnovosti.com.ua",
+        "domain_suffix:ukrreporter.com.ua",
+        "domain_suffix:ukrstag.com.ua",
+        "domain_suffix:uniar.com.ua",
+        "domain_suffix:unn.com.ua",
+        "domain_suffix:uoor.com.ua",
+        "domain_suffix:update.com.ua",
+        "domain_suffix:upsihologa.com.ua",
+        "domain_suffix:urccyl.com.ua",
+        "domain_suffix:uvp.com.ua",
+        "domain_suffix:v-variant.com.ua",
+        "domain_suffix:vapemix.com.ua",
+        "domain_suffix:varta1.com.ua",
+        "domain_suffix:vases.com.ua",
+        "domain_suffix:vasylkivrada.gov.ua",
+        "domain_suffix:vechi.com.ua",
+        "domain_suffix:vedalife.com.ua",
+        "domain_suffix:versia.com.ua",
+        "domain_suffix:veskr.com.ua",
+        "domain_suffix:viastudio.com.ua",
+        "domain_suffix:vidvaga.com.ua",
+        "domain_suffix:visnyk-irpin.com.ua",
+        "domain_suffix:vistrel.com.ua",
+        "domain_suffix:vitk.com.ua",
+        "domain_suffix:vlasnaazs.com.ua",
+        "domain_suffix:voicecrimea.com.ua",
+        "domain_suffix:volnorez.com.ua",
+        "domain_suffix:vsk-group.com.ua",
+        "domain_suffix:vsviti.com.ua",
+        "domain_suffix:vurobukarpat.com.ua",
+        "domain_suffix:warfare.com.ua",
+        "domain_suffix:waterguide.com.ua",
+        "domain_suffix:wbn.co.nz",
+        "domain_suffix:webdiz.com.ua",
+        "domain_suffix:weblance.com.ua",
+        "domain_suffix:westproekt.com.ua",
+        "domain_suffix:white-group.com.ua",
+        "domain_suffix:whyarmadillo.com.ua",
+        "domain_suffix:wide-youtube.l.google.com",
+        "domain_suffix:workfromhome.com.ua",
+        "domain_suffix:www.04141.com.ua",
+        "domain_suffix:www.04563.com.ua",
+        "domain_suffix:www.04868.com.ua",
+        "domain_suffix:www.0512.com.ua",
+        "domain_suffix:www.05366.com.ua",
+        "domain_suffix:www.0566.com.ua",
+        "domain_suffix:www.0569.com.ua",
+        "domain_suffix:www.05745.com.ua",
+        "domain_suffix:www.06239.com.ua",
+        "domain_suffix:www.06267.com.ua",
+        "domain_suffix:www.06272.com.ua",
+        "domain_suffix:www.0629.com.ua",
+        "domain_suffix:www.06452.com.ua",
+        "domain_suffix:www.4594.com.ua",
+        "domain_suffix:www.4595.com.ua",
+        "domain_suffix:www.5632.com.ua",
+        "domain_suffix:www.6262.com.ua",
+        "domain_suffix:www.alite.com.ua",
+        "domain_suffix:www.analog.com",
+        "domain_suffix:www.atschool.com.ua",
+        "domain_suffix:www.bureauveritas.com.ua",
+        "domain_suffix:www.cactuszno.com.ua",
+        "domain_suffix:www.diagram.com.ua",
+        "domain_suffix:www.digikey.com",
+        "domain_suffix:www.eurointegration.com.ua",
+        "domain_suffix:www.express-service.com.ua",
+        "domain_suffix:www.fatline.com.ua",
+        "domain_suffix:www.hunterscream.com.ua",
+        "domain_suffix:www.jabra.com",
+        "domain_suffix:www.kaleido.ai",
+        "domain_suffix:www.malyn-rada.gov.ua",
+        "domain_suffix:www.mclub.com.ua",
+        "domain_suffix:www.microchip.com",
+        "domain_suffix:www.mongodb.com",
+        "domain_suffix:www.myslenedrevo.com.ua",
+        "domain_suffix:www.nodeposit365.co.nz",
+        "domain_suffix:www.pexels.com",
+        "domain_suffix:www.poetryclub.com.ua",
+        "domain_suffix:www.pomnim.com.ua",
+        "domain_suffix:www.prichernomorie.com.ua",
+        "domain_suffix:www.qualcomm.com",
+        "domain_suffix:www.saboteur.com.ua",
+        "domain_suffix:www.schmeisser-service.com.ua",
+        "domain_suffix:www.snus-market.com.ua",
+        "domain_suffix:www.streamforex.com.ua",
+        "domain_suffix:www.supermagnit.com.ua",
+        "domain_suffix:www.support.xerox.com",
+        "domain_suffix:www.tab.co.nz",
+        "domain_suffix:www.the-village.com.ua",
+        "domain_suffix:www.ti.com",
+        "domain_suffix:www.tolkay.com.ua",
+        "domain_suffix:www.uaiato.com.ua",
+        "domain_suffix:www.volyn.com.ua",
+        "domain_suffix:www.vorkin.com.ua",
+        "domain_suffix:x-wave.com.ua",
+        "domain_suffix:xn----7sbnqbfeezfzr4k.com.ua",
+        "domain_suffix:xoxmagaz.com.ua",
+        "domain_suffix:xsts.auth.xboxlive.com",
+        "domain_suffix:youcrane.com.ua",
+        "domain_suffix:youtube-ui.l.google.com",
+        "domain_suffix:youtube.googleapis.com",
+        "domain_suffix:youtubeembeddedplayer.googleapis.com",
+        "domain_suffix:youtubei.googleapis.com",
+        "domain_suffix:yt-video-upload.l.google.com",
+        "domain_suffix:zahidfront.com.ua",
+        "domain_suffix:zaodessu.com.ua",
+        "domain_suffix:zavtra.com.ua",
+        "domain_suffix:zdspumps.com.ua",
+        "domain_suffix:zhalobi.com.ua",
+        "domain_suffix:zhitomirgaz.com.ua",
+        "domain_suffix:zhurawell.com.ua",
+        "domain_suffix:zhzh.com.ua",
+        "domain_suffix:zib.com.ua",
+        "domain_suffix:zirka-z-neba.com.ua",
+        "domain_suffix:zname.com.ua",
+        "domain_suffix:zoorinok.com.ua",
+        "domain_suffix:zt-rada.gov.ua",
+        "domain_suffix:ztgo.com.ua",
+        "domain_suffix:zvz.com.ua"
+      ],
+      "antifilter": [
+        "domain_suffix:abs-0.twimg.com",
+        "domain_suffix:abs-zero.twimg.com",
+        "domain_suffix:abs.twimg.com",
+        "domain_suffix:account.jetbrains.com",
+        "domain_suffix:accounts.supercell.com",
+        "domain_suffix:afcs.dellcdn.com",
+        "domain_suffix:aftermarket.schaeffler.com",
+        "domain_suffix:aftermarket.zf.com",
+        "domain_suffix:api.app.prod.grazie.aws.intellij.net",
+        "domain_suffix:api.home-connect.com",
+        "domain_suffix:api.openai.com",
+        "domain_suffix:api.protonmail.ch",
+        "domain_suffix:api.radarr.video",
+        "domain_suffix:app.amplitude.com",
+        "domain_suffix:app.m3u.in",
+        "domain_suffix:app.paraswap.io",
+        "domain_suffix:app.zerossl.com",
+        "domain_suffix:artifacts.elastic.co",
+        "domain_suffix:auth.openai.com",
+        "domain_suffix:auth0.openai.com",
+        "domain_suffix:bard.google.com",
+        "domain_suffix:builds.parsec.app",
+        "domain_suffix:cdn.id.supercell.com",
+        "domain_suffix:chat.openai.com",
+        "domain_suffix:cloud.mongodb.com",
+        "domain_suffix:copilot-proxy.githubusercontent.com",
+        "domain_suffix:copilot-telemetry.githubusercontent.com",
+        "domain_suffix:d.docs.live.net",
+        "domain_suffix:data-cdn.mbamupdates.com",
+        "domain_suffix:dl.discordapp.net",
+        "domain_suffix:docker.elastic.co",
+        "domain_suffix:documentation.meraki.com",
+        "domain_suffix:download.jetbrains.com",
+        "domain_suffix:download.qt.io",
+        "domain_suffix:download.screamingfrog.co.uk",
+        "domain_suffix:e1v-h.phncdn.com",
+        "domain_suffix:edge.microsoft.com",
+        "domain_suffix:edgeservices.bing.com",
+        "domain_suffix:files.oaiusercontent.com",
+        "domain_suffix:firefly-ps.adobe.io",
+        "domain_suffix:fw-download.ubnt.com",
+        "domain_suffix:fw-update.ubnt.com",
+        "domain_suffix:gallery.zetalliance.org",
+        "domain_suffix:game.brawlstarsgame.com",
+        "domain_suffix:gemini.google.com",
+        "domain_suffix:gllto.glpals.com",
+        "domain_suffix:i.4pda.ws",
+        "domain_suffix:images.discordapp.net",
+        "domain_suffix:login.amd.com",
+        "domain_suffix:master.qt.io",
+        "domain_suffix:mobile.events.data.microsoft.com",
+        "domain_suffix:myworld-portal.leica-geosystems.com",
+        "domain_suffix:news.google.com",
+        "domain_suffix:openwrt.wk.cz",
+        "domain_suffix:os.mbed.com",
+        "domain_suffix:packages.gitlab.com",
+        "domain_suffix:path3.xtracloud.net",
+        "domain_suffix:pbs.twimg.com",
+        "domain_suffix:plugins.jetbrains.com",
+        "domain_suffix:radarr.servarr.com",
+        "domain_suffix:releases.hashicorp.com",
+        "domain_suffix:rpm.grafana.com",
+        "domain_suffix:ru.bellingcat.com",
+        "domain_suffix:ru.depositphotos.com",
+        "domain_suffix:ru.iherb.com",
+        "domain_suffix:ru.krymr.com",
+        "domain_suffix:siemens-home.bsh-group.com",
+        "domain_suffix:store.supercell.com",
+        "domain_suffix:support.cambiumnetworks.com",
+        "domain_suffix:support.ruckuswireless.com",
+        "domain_suffix:sydney.bing.com",
+        "domain_suffix:tokenized.play.google.com",
+        "domain_suffix:tr.anidub.com",
+        "domain_suffix:video.twimg.com",
+        "domain_suffix:weblance.com.ua",
+        "domain_suffix:www.analog.com",
+        "domain_suffix:www.currenttime.tv",
+        "domain_suffix:www.hetzner.com",
+        "domain_suffix:www.hrw.org",
+        "domain_suffix:www.jabra.com",
+        "domain_suffix:www.kavkazr.com",
+        "domain_suffix:www.microchip.com",
+        "domain_suffix:www.qualcomm.com",
+        "domain_suffix:www.stalker2.com",
+        "domain_suffix:www.the-village.ru",
+        "domain_suffix:www.ti.com"
+      ]
+    }
+  }
+}

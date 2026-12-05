@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bsky.app",
+        "bsky.social",
+        "cms-twdigitalassets.com",
+        "mastodon.social",
+        "periscope.tv",
+        "pscp.tv",
+        "redd.it",
+        "reddit.app.link",
+        "reddit.com",
+        "reddit.map.fastly.net",
+        "redditblog.com",
+        "reddithelp.com",
+        "redditinc.com",
+        "redditmail.com",
+        "redditmedia.com",
+        "redditspace.com",
+        "redditstatic.com",
+        "redditstatus.com",
+        "t.co",
+        "tellapart.com",
+        "tweetdeck.com",
+        "twimg.com",
+        "twitpic.com",
+        "twitter.biz",
+        "twitter.com",
+        "twitter.jp",
+        "twitter.map.fastly.net",
+        "twittercommunity.com",
+        "twitterflightschool.com",
+        "twitterinc.com",
+        "twitteroauth.com",
+        "twitterstat.us",
+        "twtrdns.net",
+        "twttr.com",
+        "twttr.net",
+        "twvid.com",
+        "vine.co",
+        "x.com"
+      ]
+    }
+  ]
+}
