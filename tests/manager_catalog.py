@@ -23,5 +23,7 @@ awk -F '\\t' -v kp=zmc0_ -v gname=Russia -v idx="$2/index" -v meta="$2/meta" "$Z
     expect = [(e, "d") for e in manifest["domain_lists"]] + [(e, "s") for e in manifest["categories"]]
     actual = set((temp / "index").read_text().splitlines())
     assert actual == {f'zmc0_{e["id"]}|{e["format"]}|{e["url"]}|{kind}' for e, kind in expect}
-    assert len((temp / "services").read_text().splitlines()) == len(expect)
-    print(f"OK: Zapret-Manager imported {len(expect)} catalog entries")
+    tiles = (temp / "services").read_text().splitlines()
+    assert len(tiles) == 1
+    assert tiles[0].split("|")[7] == "zmc0_rsr_universal,zmc0_rsr_service_ip"
+    print("OK: the actual Zapret-Manager parser exposes one tile with both sets")

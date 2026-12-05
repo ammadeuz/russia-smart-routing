@@ -5,155 +5,28 @@
   "domain_lists": [
     {
       "id": "rsr_universal",
-      "name_ru": "Universal — домены",
+      "name_ru": "Russia Smart Routing",
       "source": "russia-smart-routing",
-      "source_name": "Universal",
+      "source_name": "Russia Smart Routing",
       "format": "srs",
       "kind": "domains",
       "file": "universal.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/universal.srs"
-    },
-    {
-      "id": "rsr_youtube",
-      "name_ru": "YouTube и YouTube Music",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "youtube.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/youtube.srs"
-    },
-    {
-      "id": "rsr_telegram",
-      "name_ru": "Telegram",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "telegram.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/telegram.srs"
-    },
-    {
-      "id": "rsr_discord",
-      "name_ru": "Discord",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "discord.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/discord.srs"
-    },
-    {
-      "id": "rsr_ai_all",
-      "name_ru": "AI",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "ai_all.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/ai_all.srs"
-    },
-    {
-      "id": "rsr_meta",
-      "name_ru": "Meta",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "meta.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/meta.srs"
-    },
-    {
-      "id": "rsr_whatsapp",
-      "name_ru": "WhatsApp",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "whatsapp.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/whatsapp.srs"
-    },
-    {
-      "id": "rsr_signal",
-      "name_ru": "Signal",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "signal.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/signal.srs"
-    },
-    {
-      "id": "rsr_github",
-      "name_ru": "GitHub",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "github.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/github.srs"
-    },
-    {
-      "id": "rsr_opencode",
-      "name_ru": "OpenCode",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "opencode.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/opencode.srs"
-    },
-    {
-      "id": "rsr_huggingface",
-      "name_ru": "Hugging Face",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "huggingface.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/huggingface.srs"
-    },
-    {
-      "id": "rsr_social",
-      "name_ru": "X и Reddit",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "social.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/social.srs"
-    },
-    {
-      "id": "rsr_media",
-      "name_ru": "Spotify, Twitch и TikTok",
-      "source": "russia-smart-routing",
-      "source_name": "Services",
-      "format": "srs",
-      "kind": "domains",
-      "file": "media.srs",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/media.srs"
+      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/universal.srs",
+      "same_as_ip": [
+        "rsr_service_ip"
+      ]
     }
   ],
   "categories": [
     {
-      "id": "rsr_essential_ip",
-      "name_ru": "Essential IP — Telegram, Discord, Meta",
+      "id": "rsr_service_ip",
+      "name_ru": "Service IP",
       "source": "russia-smart-routing",
-      "source_name": "Essential IP",
+      "source_name": "Russia Smart Routing",
       "format": "lst",
       "kind": "subnets",
-      "file": "essential_ip_ipv4.lst",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/essential_ip_ipv4.lst"
-    },
-    {
-      "id": "rsr_extended_ip",
-      "name_ru": "Extended IP — опционально",
-      "source": "russia-smart-routing",
-      "source_name": "Extended IP",
-      "format": "lst",
-      "kind": "subnets",
-      "file": "extended_ip_ipv4.lst",
-      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/extended_ip_ipv4.lst"
+      "file": "service_ip_ipv4.lst",
+      "url": "https://raw.githubusercontent.com/ammadeuz/russia-smart-routing/main/public/service_ip_ipv4.lst"
     }
   ]
 }

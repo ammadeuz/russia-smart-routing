@@ -1,44 +1,402 @@
 {
-  "regional": ["russia_inside", "block", "geoblock", "refilter", "antifilter"],
-  "services": {
-    "youtube": ["YouTube и YouTube Music", ["youtube"]],
-    "telegram": ["Telegram", ["telegram"]],
-    "discord": ["Discord", ["discord"]],
-    "ai_all": ["AI", ["ai_all"]],
-    "meta": ["Meta", ["meta"]],
-    "whatsapp": ["WhatsApp", ["whatsapp"]],
-    "signal": ["Signal", []],
-    "github": ["GitHub", ["github"]],
-    "opencode": ["OpenCode", []],
-    "huggingface": ["Hugging Face", ["huggingface"]],
-    "social": ["X и Reddit", ["twitter", "reddit"]],
-    "media": ["Spotify, Twitch и TikTok", ["spotify", "twitch", "tiktok"]]
+  "regional": [
+    "russia_inside",
+    "block",
+    "geoblock",
+    "refilter",
+    "antifilter"
+  ],
+  "service_groups": {
+    "video": [
+      "youtube",
+      "youtube_images",
+      "spotify"
+    ],
+    "messaging_social": [
+      "telegram",
+      "meta",
+      "whatsapp",
+      "twitter"
+    ],
+    "ai_creation": [
+      "ai_all",
+      "ai_video",
+      "ai_cloud_gpu",
+      "figma_adobe",
+      "openai",
+      "anthropic",
+      "google_ai",
+      "xai",
+      "openrouter",
+      "cursor",
+      "perplexity",
+      "copilot",
+      "deepseek",
+      "qwen",
+      "kimi",
+      "midjourney",
+      "elevenlabs"
+    ],
+    "development": [
+      "github"
+    ],
+    "news": [
+      "news"
+    ]
+  },
+  "ip_sources": [
+    "telegram",
+    "meta",
+    "twitter"
+  ],
+  "regional_direct": [
+    "ru_whitelist",
+    "ru_only_inside"
+  ],
+  "domain_exclusion_sources": [
+    "google_play",
+    "reddit",
+    "twitch",
+    "tiktok",
+    "discord",
+    "huggingface"
+  ],
+  "ip_exclusion_sources": [
+    "discord",
+    "discord_voice"
+  ],
+  "explicit_direct": {
+    "google_play": [
+      "gvt2.com"
+    ],
+    "signal": [
+      "signal.org",
+      "signal.art",
+      "signal.group",
+      "signal.link",
+      "signal.me",
+      "signal.tube"
+    ],
+    "opencode": [
+      "opencode.ai",
+      "opencode.dev"
+    ]
   },
   "local": {
-    "youtube": ["music.youtube.com"],
-    "signal": ["signal.org", "signal.art", "signal.group", "signal.link", "signal.me", "signal.tube"],
-    "opencode": ["opencode.ai"]
+    "youtube": {
+      "domain_suffix": [
+        "music.youtube.com"
+      ]
+    },
+    "capcut": {
+      "domain_suffix": [
+        "capcut.com",
+        "capcut.net",
+        "capcut-app.com",
+        "capcutapi.com",
+        "capcutstatic.com",
+        "capcutvod.com",
+        "capcutcdn-us.com",
+        "capcutapi.us",
+        "capcutw.us",
+        "pippit.ai",
+        "hypic.com",
+        "hypiccdn.us"
+      ]
+    },
+    "podcasts": {
+      "domain_suffix": [
+        "meduza.io",
+        "libolibo.ru",
+        "libolibo.me",
+        "transistorcdn.com"
+      ],
+      "domain": [
+        "feeds.transistor.fm",
+        "share.transistor.fm",
+        "nopravilno.libsyn.com",
+        "news.audio-junction.site",
+        "media.transistor.fm",
+        "audio.transistor.fm",
+        "cdn.transistor.fm",
+        "assets.transistor.fm",
+        "img.transistor.fm",
+        "img.transistorcdn.com",
+        "traffic.libsyn.com"
+      ]
+    },
+    "github_actions": {
+      "domain_suffix": [
+        "actions.githubusercontent.com",
+        "codeload.github.com",
+        "github-releases.githubusercontent.com"
+      ],
+      "domain_regex": [
+        "^github-production-(release-asset|repository-file|repository-image|upload-manifest-file|user-asset)-[0-9a-z]{6}\\.s3\\.amazonaws\\.com$",
+        "^productionresultssa[0-9]+\\.blob\\.core\\.windows\\.net$"
+      ]
+    },
+    "independent_media": {
+      "domain_suffix": [
+        "meduza.io",
+        "zona.media",
+        "mediazona.ca",
+        "novayagazeta.eu",
+        "tvrain.tv",
+        "theins.ru",
+        "istories.media",
+        "proekt.media",
+        "agents.media",
+        "verstka.media",
+        "doxa.team",
+        "holod.media",
+        "currenttime.tv",
+        "svoboda.org",
+        "moscowtimes.ru",
+        "thebell.io",
+        "ovd.info",
+        "bumaga.eu",
+        "paperpaper.ru",
+        "ru.themoscowtimes.com"
+      ]
+    }
   },
   "local_sources": {
-    "youtube": "https://music.youtube.com/",
-    "signal": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
-    "opencode": "https://opencode.ai/docs/providers/"
+    "youtube": [
+      "https://music.youtube.com/"
+    ],
+    "capcut": [
+      "https://www.capcut.com/",
+      "https://www.pippit.ai/"
+    ],
+    "podcasts": [
+      "https://meduza.io/rss/podcasts/meduza-v-kurse",
+      "https://meduza.io/rss/podcasts/tekst-nedeli",
+      "https://libolibo.ru/nopravilno",
+      "https://feeds.transistor.fm/d5dbb520-591e-4288-a82e-15debf3ff13f",
+      "https://transistor.fm/security/"
+    ],
+    "github_actions": [
+      "https://docs.github.com/en/actions/reference/runners/self-hosted-runners#communication",
+      "https://github.com/Dushnilin/tachyon-lists/blob/main/release/json/github.json"
+    ],
+    "independent_media": [
+      "https://github.com/Dushnilin/tachyon-lists/blob/main/release/json/news.json",
+      "https://www.themoscowtimes.com/2025/12/17/roskomnadzor-seizes-domains-including-moscowtimesru-without-court-order-a91464"
+    ],
+    "messaging_networks": [
+      "https://www.peeringdb.com/net?asn=32934",
+      "https://core.telegram.org/resources/cidr.txt"
+    ],
+    "whatsapp_as11917": [
+      "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS11917",
+      "https://rdap.arin.net/registry/autnum/11917"
+    ]
   },
-  "essential_ip": ["telegram", "discord", "meta"],
-  "extended_ip": ["refilter", "antifilter", "twitter"],
-  "regional_direct": ["ru_whitelist", "ru_only_inside"],
-  "shared_ip": ["cloudflare", "cloudfront", "hetzner", "ovh", "digitalocean"],
-  "shared_domain_roots": [
-    "akamai.net", "akamaiedge.net", "akamaihd.net", "akamai.com", "akamaized.net",
-    "amazonaws.com", "azure.com", "azureedge.net", "cloudapp.azure.com", "webpubsub.azure.com",
-    "cloudflare.com", "cloudflare.net", "cloudflare-dns.com", "cloudfront.net", "workers.dev", "pages.dev",
-    "fastly.net", "fastly.com", "fastlylb.net", "edgekey.net", "edgesuite.net", "digitaloceanspaces.com",
-    "doubleclick.net", "google.com", "googleapis.com", "googleusercontent.com", "gstatic.com",
-    "gvt1.com", "gvt2.com", "google.com.hk", "appspot.com", "firebaseapp.com", "web.app",
-    "apple.com", "icloud.com", "microsoft.com", "live.com", "windows.net", "office.com",
-    "office365.com", "onmicrosoft.com", "azurewebsites.net", "herokuapp.com", "vercel.app", "netlify.app",
-    "github.io", "githubusercontent.com", "githubassets.com"
+  "shared_ip": [
+    "cloudflare",
+    "cloudfront",
+    "hetzner",
+    "ovh",
+    "digitalocean",
+    "fastly"
   ],
-  "allow_service_roots": {"github": ["githubusercontent.com", "githubassets.com"]},
-  "min_counts": {"russia_inside": 50000, "block": 500, "geoblock": 600, "refilter": 50000, "antifilter": 500, "youtube": 100}
+  "shared_domain_roots": [
+    "akamai.net",
+    "akamaiedge.net",
+    "akamaihd.net",
+    "akamai.com",
+    "akamaized.net",
+    "amazonaws.com",
+    "azure.com",
+    "azureedge.net",
+    "cloudapp.azure.com",
+    "webpubsub.azure.com",
+    "cloudflare.com",
+    "cloudflare.net",
+    "cloudflare-dns.com",
+    "cloudfront.net",
+    "workers.dev",
+    "pages.dev",
+    "fastly.net",
+    "fastly.com",
+    "fastlylb.net",
+    "edgekey.net",
+    "edgesuite.net",
+    "digitaloceanspaces.com",
+    "doubleclick.net",
+    "google.com",
+    "googleapis.com",
+    "googleusercontent.com",
+    "gstatic.com",
+    "gvt1.com",
+    "gvt2.com",
+    "google.com.hk",
+    "appspot.com",
+    "firebaseapp.com",
+    "web.app",
+    "apple.com",
+    "icloud.com",
+    "microsoft.com",
+    "live.com",
+    "windows.net",
+    "office.com",
+    "office365.com",
+    "onmicrosoft.com",
+    "azurewebsites.net",
+    "herokuapp.com",
+    "vercel.app",
+    "netlify.app",
+    "blob.core.windows.net",
+    "libsyn.com",
+    "transistor.fm",
+    "mave.digital",
+    "akamaized.com",
+    "edgekey.net"
+  ],
+  "min_counts": {
+    "russia_inside": 50000,
+    "block": 500,
+    "geoblock": 600,
+    "refilter": 50000,
+    "antifilter": 500,
+    "youtube": 100
+  },
+  "local_ip": {
+    "whatsapp_as11917": [
+      "2a03:2884:10::/46",
+      "2a03:2884:10::/48",
+      "2a03:2884:11::/48",
+      "2a03:2884:12::/48",
+      "2a03:2884:13::/48",
+      "2a03:2884:14::/46",
+      "2a03:2884:14::/48",
+      "2a03:2884:15::/48",
+      "2a03:2884:16::/48",
+      "2a03:2884:17::/48",
+      "2a03:2884:18::/46",
+      "2a03:2884:18::/48",
+      "2a03:2884:19::/48",
+      "2a03:2884:1::/48",
+      "2a03:2884:1a::/48",
+      "2a03:2884:1b::/48",
+      "2a03:2884:1c::/46",
+      "2a03:2884:1c::/48",
+      "2a03:2884:1d::/48",
+      "2a03:2884:1e::/48",
+      "2a03:2884:1f::/48",
+      "2a03:2884:20::/46",
+      "2a03:2884:20::/48",
+      "2a03:2884:21::/48",
+      "2a03:2884:22::/48",
+      "2a03:2884:23::/48",
+      "2a03:2884:24::/46",
+      "2a03:2884:24::/48",
+      "2a03:2884:25::/48",
+      "2a03:2884:26::/48",
+      "2a03:2884:27::/48",
+      "2a03:2884:28::/46",
+      "2a03:2884:28::/48",
+      "2a03:2884:29::/48",
+      "2a03:2884:2::/48",
+      "2a03:2884:2a::/48",
+      "2a03:2884:2b::/48",
+      "2a03:2884:2c::/46",
+      "2a03:2884:2c::/48",
+      "2a03:2884:2d::/48",
+      "2a03:2884:2e::/48",
+      "2a03:2884:2f::/48",
+      "2a03:2884:30::/46",
+      "2a03:2884:30::/48",
+      "2a03:2884:31::/48",
+      "2a03:2884:32::/48",
+      "2a03:2884:33::/48",
+      "2a03:2884:3::/48",
+      "2a03:2884:4::/46",
+      "2a03:2884:4::/48",
+      "2a03:2884:5::/48",
+      "2a03:2884:6::/48",
+      "2a03:2884:7::/48",
+      "2a03:2884:8::/46",
+      "2a03:2884:8::/48",
+      "2a03:2884:9::/48",
+      "2a03:2884::/46",
+      "2a03:2884::/48",
+      "2a03:2884:a::/48",
+      "2a03:2884:b::/48",
+      "2a03:2884:c::/46",
+      "2a03:2884:c::/48",
+      "2a03:2884:d::/48",
+      "2a03:2884:e::/48",
+      "2a03:2884:f::/48",
+      "57.136.0.0/22",
+      "57.136.0.0/24",
+      "57.136.1.0/24",
+      "57.136.10.0/24",
+      "57.136.11.0/24",
+      "57.136.12.0/22",
+      "57.136.12.0/24",
+      "57.136.13.0/24",
+      "57.136.14.0/24",
+      "57.136.15.0/24",
+      "57.136.16.0/22",
+      "57.136.16.0/24",
+      "57.136.17.0/24",
+      "57.136.18.0/24",
+      "57.136.19.0/24",
+      "57.136.2.0/24",
+      "57.136.20.0/22",
+      "57.136.20.0/24",
+      "57.136.21.0/24",
+      "57.136.22.0/24",
+      "57.136.23.0/24",
+      "57.136.24.0/22",
+      "57.136.24.0/24",
+      "57.136.25.0/24",
+      "57.136.26.0/24",
+      "57.136.27.0/24",
+      "57.136.28.0/22",
+      "57.136.28.0/24",
+      "57.136.29.0/24",
+      "57.136.3.0/24",
+      "57.136.30.0/24",
+      "57.136.31.0/24",
+      "57.136.32.0/22",
+      "57.136.32.0/24",
+      "57.136.33.0/24",
+      "57.136.34.0/24",
+      "57.136.35.0/24",
+      "57.136.36.0/22",
+      "57.136.36.0/24",
+      "57.136.37.0/24",
+      "57.136.38.0/24",
+      "57.136.39.0/24",
+      "57.136.4.0/22",
+      "57.136.4.0/24",
+      "57.136.40.0/22",
+      "57.136.40.0/24",
+      "57.136.41.0/24",
+      "57.136.42.0/24",
+      "57.136.43.0/24",
+      "57.136.44.0/22",
+      "57.136.44.0/24",
+      "57.136.45.0/24",
+      "57.136.46.0/24",
+      "57.136.47.0/24",
+      "57.136.48.0/22",
+      "57.136.48.0/24",
+      "57.136.49.0/24",
+      "57.136.5.0/24",
+      "57.136.50.0/24",
+      "57.136.51.0/24",
+      "57.136.6.0/24",
+      "57.136.7.0/24",
+      "57.136.8.0/22",
+      "57.136.8.0/24",
+      "57.136.9.0/24"
+    ]
+  },
+  "local_ip_snapshot": {
+    "whatsapp_as11917": "2026-12-05T00:00:00Z"
+  }
 }

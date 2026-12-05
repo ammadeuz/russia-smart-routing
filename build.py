@@ -88,7 +88,8 @@ def excluded_by(kind, value, denies):
     return matches
 
 
-def domain_output(origins, denies, blocked_roots):
+def domain_output(origins, denies, blocked_roots, deny_exact=None):
+    deny_exact = deny_exact or {}
     accepted = {}
     skipped = {}
     for (kind, value), sources in sorted(origins.items()):
@@ -96,6 +97,8 @@ def domain_output(origins, denies, blocked_roots):
             reason = "unbounded substring; covered roots and explicit hosts retained"
         elif kind == "domain_suffix" and value.lstrip(".") in blocked_roots:
             reason = "shared platform root; specific descendants retained"
+        elif kind == "domain" and value in deny_exact:
+            reason = "matched exact exclusion"
         elif found := excluded_by(kind, value, denies):
             reason = "covered by direct suffix: " + ", ".join(found)
         else:
@@ -162,20 +165,31 @@ def ip_output(origins, denied):
     return accepted, removed
 
 
-def headless(rows, masks):
+def headless(rows, masks, exact_masks=()):
     groups = defaultdict(list)
     for kind, val in sorted(rows):
         groups[kind].append(val)
     rule = dict(groups)
-    if masks:
-        rule = {"type": "logical", "mode": "and",
-                "rules": [rule, {"domain_suffix": masks, "invert": True}]}
+    if masks or exact_masks:
+        exclusion = {"invert": True}
+        if masks:
+            exclusion["domain_suffix"] = masks
+        if exact_masks:
+            exclusion["domain"] = list(exact_masks)
+        rule = {"type": "logical", "mode": "and", "rules": [rule, exclusion]}
     return {"version": 3, "rules": [rule]}
 
 
 def canonical_rule(obj):
     if isinstance(obj, dict):
-        return {k: canonical_rule([v] if k in CORE and isinstance(v, str) else v) for k, v in obj.items()}
+        result = {k: canonical_rule([v] if k in CORE and isinstance(v, str) else v)
+                  for k, v in obj.items()}
+        # The binary matcher folds an exact host into a same-name suffix.
+        if "domain" in result and "domain_suffix" in result:
+            result["domain"] = sorted(set(result["domain"]) - set(result["domain_suffix"]))
+            if not result["domain"]:
+                del result["domain"]
+        return result
     if isinstance(obj, list):
         if all(isinstance(v, str) for v in obj):
             return sorted(obj)
@@ -219,9 +233,11 @@ def build(args, target):
     entries = {a["id"]: a for a in cat["lists"]}
     sources = {}
     upstream = {}
-    needed = set(POLICY["regional"] + POLICY["essential_ip"] + POLICY["extended_ip"]
-                 + POLICY["regional_direct"] + POLICY["shared_ip"])
-    needed.update(src for _, srcs in POLICY["services"].values() for src in srcs)
+    domain_sources = list(dict.fromkeys(POLICY["regional"] +
+                          [name for group in POLICY["service_groups"].values() for name in group]))
+    needed = set(domain_sources + POLICY["ip_sources"] + POLICY["regional_direct"]
+                 + POLICY["shared_ip"] + POLICY["domain_exclusion_sources"]
+                 + POLICY["ip_exclusion_sources"])
     for name in sorted(needed):
         entry = entries[name]
         path = f"release/json/{name}.json"
@@ -265,10 +281,16 @@ def build(args, target):
                     rules[k, v].add(name)
         return rules
 
-    direct = collect(POLICY["regional_direct"], "domain")
+    direct = collect(POLICY["regional_direct"] + POLICY["domain_exclusion_sources"], "domain")
+    for name, values in POLICY["explicit_direct"].items():
+        for value in values:
+            direct["domain_suffix", value].add(f"policy:{name}")
+    # Play's source contains Googlevideo regex used for media. Exclude explicit Play
+    # names and download domains while retaining the YouTube video CDN.
     denies = {v: sorted(s) for (k, v), s in direct.items() if k == "domain_suffix"}
-    shared = set().union(*(ips(upstream[n]) for n in POLICY["shared_ip"]))
-    direct_ip = set().union(*(ips(upstream[n]) for n in POLICY["regional_direct"]))
+    exact_denies = {v: sorted(s) for (k, v), s in direct.items() if k == "domain"}
+    ip_mask_sources = POLICY["shared_ip"] + POLICY["ip_exclusion_sources"] + POLICY["regional_direct"]
+    ip_masks = set().union(*(ips(upstream[n]) for n in ip_mask_sources))
     outputs = {}
     manifest_lists = {}
     provenance = {}
@@ -276,11 +298,12 @@ def build(args, target):
     catalog = {"version": cat["generated_at"], "generated_at": cat["generated_at"],
                "base_url": args.base_url.rstrip("/"), "domain_lists": [], "categories": []}
 
-    def add(name, title, group, origins, rows, masks, skipped, components, mask_sources=None):
-        kind = "ip" if group.endswith("IP") else "domain"
+    def add(name, title, kind, origins, rows, masks, skipped, components, exact_masks=None):
+        exact_masks = exact_masks or []
+        group = "Russia Smart Routing"
         guard(name, len(rows), old.get("lists", {}).get(name, {}).get("total"))
         outputs[name] = set(rows)
-        source = headless(rows, masks)
+        source = headless(rows, masks, exact_masks)
         rules_path = target / f"{name}.json"
         write(rules_path, source)
         binary = target / f"{name}.srs"
@@ -293,7 +316,8 @@ def build(args, target):
             raise ValueError(f"{name}: binary differs after decompilation")
         decoded.unlink()
         # Use typed lines; a negative mask is visible and deliberately not a raw router import.
-        lines = {f"{k}:{v}" for k, v in rows} | {f"exclude_domain_suffix:{v}" for v in masks}
+        lines = ({f"{k}:{v}" for k, v in rows} | {f"exclude_domain_suffix:{v}" for v in masks}
+                 | {f"exclude_domain:{v}" for v in exact_masks})
         (target / f"{name}.lst").write_text("\n".join(sorted(lines)) + "\n")
         exported = [binary, target / f"{name}.lst", rules_path]
         if kind == "ip":
@@ -315,14 +339,15 @@ def build(args, target):
         provenance[name] = {
             "entries": {f"{k}:{v}": sorted(s) if isinstance(s, set) else s for (k, v), s in sorted(rows.items())},
             "excluded": skipped,
-            "negative_masks": {v: mask_sources[v] for v in masks},
+            "negative_masks": {f"domain_suffix:{v}": denies[v] for v in masks} |
+                              {f"domain:{v}": exact_denies[v] for v in exact_masks},
         }
         manifest_lists[name] = {
             "title": title, "group": group, "sources": components,
             "input_counts": counts([row for row, src in origins.items() for _ in src]),
             "input_unique": len(origins), "total": len(rows), "counts": counts(rows),
-            "negative_masks": len(masks), "excluded": len(skipped),
-            "examples": sorted(lines - {f"exclude_domain_suffix:{v}" for v in masks})[:5],
+            "negative_masks": len(masks) + len(exact_masks), "excluded": len(skipped),
+            "examples": sorted(f"{k}:{v}" for k, v in rows)[:5],
             "files": {("router_ipv4" if p.name.endswith("_ipv4.lst") else p.suffix[1:]):
                       {"path": p.name, "sha256": digest(p), "bytes": p.stat().st_size}
                       for p in exported}
@@ -333,44 +358,36 @@ def build(args, target):
                                 "kind": "domains" if kind == "domain" else "subnets",
                                 "file": router_file.name, "url": f"{catalog['base_url']}/{router_file.name}"})
 
-    blocked = set(POLICY["shared_domain_roots"])
-    for name, title, sources_for_list in [
-        ("universal", "Universal — домены", POLICY["regional"]),
-        *((n, title, srcs) for n, (title, srcs) in POLICY["services"].items()),
-    ]:
-        origins = collect(sources_for_list, "domain")
-        local = POLICY["local"].get(name, [])
-        for value in local:
-            origins["domain_suffix", value].add(f"local:{name}")
-        exceptions = blocked - set(POLICY["allow_service_roots"].get(name, []))
-        effective_denies = denies
-        rows, masks, skipped = domain_output(origins, effective_denies, exceptions)
-        add(name, title, "Universal" if name == "universal" else "Services",
-            origins, rows, masks, skipped, sources_for_list + ([f"local:{name}"] if local else []), effective_denies)
+    origins = collect(domain_sources, "domain")
+    for name, entries_by_type in POLICY["local"].items():
+        for kind, values in entries_by_type.items():
+            for value in values:
+                origins[kind, normalize(kind, value)].add(f"local:{name}")
+    rows, masks, skipped = domain_output(origins, denies, set(POLICY["shared_domain_roots"]), exact_denies)
+    add("universal", "Russia Smart Routing", "domain", origins, rows, masks, skipped,
+        domain_sources + [f"local:{name}" for name in POLICY["local"]], sorted(exact_denies))
 
-    essential = set()
-    for name, title, group, masks in [
-        ("essential_ip", "Essential IP — Telegram, Discord, Meta", "Essential IP", shared),
-        ("extended_ip", "Extended IP — опционально", "Extended IP", shared | direct_ip),
-    ]:
-        if name == "extended_ip":
-            masks = masks | essential
-        components = POLICY[name]
-        origins = collect(components, "ip")
-        rows, removed = ip_output(origins, masks)
-        if any(not net.is_global or net.is_multicast or net.prefixlen < (12 if net.version == 4 else 28)
-               for net in ips(rows)):
-            raise ValueError(f"{name}: suspicious broad IP prefix")
-        if name == "essential_ip":
-            essential = ips(rows)
-        add(name, title, group, origins, rows, [],
-            {f"{k}:{v}": {"inputs": src, "reason": "overlap with excluded ranges"}
-             for (k, v), src in sorted(removed.items())}, components)
+    components = POLICY["ip_sources"]
+    origins = collect(components, "ip")
+    for name, values in POLICY["local_ip"].items():
+        for value in values:
+            origins["ip_cidr", normalize("ip_cidr", value)].add(f"local:{name}")
+    rows, removed = ip_output(origins, ip_masks)
+    if any(not net.is_global or net.is_multicast or net.prefixlen < (12 if net.version == 4 else 28)
+           for net in ips(rows)):
+        raise ValueError("service_ip: suspicious broad IP prefix")
+    add("service_ip", "Service IP", "ip", origins, rows, [],
+        {f"{k}:{v}": {"inputs": src, "reason": "overlap with excluded ranges"}
+         for (k, v), src in sorted(removed.items())}, components + [f"local:{name}" for name in POLICY["local_ip"]])
+    catalog["domain_lists"][0]["same_as_ip"] = [catalog["categories"][0]["id"]]
 
     manifest = {"schema": 1, "built_at": datetime.now(timezone.utc).isoformat(),
                 "upstream_commit": rev, "upstream_generated_at": cat["generated_at"],
                 "compiler": launch(args.sing_box, "version").splitlines()[0],
                 "sources": sources, "local_sources": POLICY["local_sources"], "lists": manifest_lists,
+                "service_groups": POLICY["service_groups"], "catalog_tiles": 1,
+                "local_ip_snapshot": POLICY["local_ip_snapshot"],
+                "policy_file": "policy.json",
                 "list_exact_overlap": {a: {b: len(outputs[a] & outputs[b]) for b in outputs} for a in outputs},
                 "positive_domain_coverage_ignoring_masks_and_regex": domain_overlap(outputs),
                 "regional_exact_overlap": {a: {b: len(set(upstream[a]) & set(upstream[b]))
@@ -380,13 +397,11 @@ def build(args, target):
         diff[name] = {"added": [], "removed": (previous / f"{name}.lst").read_text().splitlines()}
     write(target / "lists.json", catalog)
     write(target / "manifest.json", manifest)
-    write(target / "provenance.json", {"schema": 1, "lists": provenance, "regional_direct_domains": denies,
-                                       "ip_mask_sources": {"essential_ip": POLICY["shared_ip"],
-                                                           "extended_ip": POLICY["shared_ip"] + POLICY["regional_direct"]
-                                                           + ["essential_ip"]},
+    write(target / "provenance.json", {"schema": 2, "lists": provenance,
+                                       "direct_domain_suffixes": denies, "direct_exact_domains": exact_denies,
+                                       "ip_mask_sources": ip_mask_sources,
                                        "ip_mask_input": {n: sorted(str(ip) for ip in ips(upstream[n]))
-                                                         for n in POLICY["shared_ip"] + POLICY["regional_direct"]}},
-          compact=True)
+                                                         for n in ip_mask_sources}}, compact=True)
     write(target / "diff.json", {"schema": 1, "previous_upstream_commit": old.get("upstream_commit"),
                                  "current_upstream_commit": rev, "lists": diff}, compact=True)
 

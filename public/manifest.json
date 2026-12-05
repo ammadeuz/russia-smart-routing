@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "built_at": "2026-12-05T03:21:06.637748+00:00",
+  "built_at": "2026-12-05T03:37:32.749367+00:00",
   "upstream_commit": "dff59c28d828c2ccb64c12b49af248322ecf1cd3",
   "upstream_generated_at": "2026-12-04T20:46:43Z",
   "compiler": "sing-box version 1.12.14",
@@ -19,6 +19,46 @@
       },
       "total": 456,
       "unique": 456
+    },
+    "ai_cloud_gpu": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ai_cloud_gpu.json",
+          "sha256": "96de619435a68c51866ce3be3ba47847f132dca15f7ad087a6833167cb283d74"
+        }
+      },
+      "counts": {
+        "domain_suffix": 34
+      },
+      "total": 34,
+      "unique": 34
+    },
+    "ai_video": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/ai_video.json",
+          "sha256": "08fa07981a189147a6f566adf694c43fac7dda332edee8f931064144ada38372"
+        }
+      },
+      "counts": {
+        "domain_suffix": 37
+      },
+      "total": 37,
+      "unique": 37
+    },
+    "anthropic": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/anthropic.json",
+          "sha256": "f06906c02c22f0d4fe6c9d61dc58dad6831f35f213ce6bfafcca925136ca102b"
+        }
+      },
+      "counts": {
+        "domain": 2,
+        "domain_suffix": 18
+      },
+      "total": 20,
+      "unique": 20
     },
     "antifilter": {
       "files": {
@@ -85,6 +125,46 @@
       "total": 217,
       "unique": 217
     },
+    "copilot": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/copilot.json",
+          "sha256": "359cfea66982e67f977106248419b1b62daf7e3d2bd3d58d75dc10e6e2d8fe20"
+        }
+      },
+      "counts": {
+        "domain": 3,
+        "domain_suffix": 10
+      },
+      "total": 13,
+      "unique": 13
+    },
+    "cursor": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/cursor.json",
+          "sha256": "b484be8212de33c539852b861ac7cde9274b3f0646c7b5d374b890d7f51ba56b"
+        }
+      },
+      "counts": {
+        "domain_suffix": 70
+      },
+      "total": 70,
+      "unique": 70
+    },
+    "deepseek": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/deepseek.json",
+          "sha256": "b58cb3740f147c0c0e8a8fe85c63e51e3b3d3edfb3309954d8cda9fe6b896d5b"
+        }
+      },
+      "counts": {
+        "domain_suffix": 7
+      },
+      "total": 7,
+      "unique": 7
+    },
     "digitalocean": {
       "files": {
         "json": {
@@ -121,6 +201,69 @@
       "total": 486,
       "unique": 486
     },
+    "discord_voice": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/discord_voice.json",
+          "sha256": "b0afdf70a7f8e725e2644b15d788fb12763111d61733c5785cfcac063db29075"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/discord_voice.lst",
+          "sha256": "0a73a1256630e3ba94507cb74f5503eccc94df7f016851d1f13af3d0185e18e6"
+        }
+      },
+      "counts": {
+        "domain_suffix": 1,
+        "ip_cidr": 457
+      },
+      "total": 458,
+      "unique": 458
+    },
+    "elevenlabs": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/elevenlabs.json",
+          "sha256": "7ad7a8278dcfd0b5701252a74d65857931cfc1167b961c7315b91c037e95bff2"
+        }
+      },
+      "counts": {
+        "domain_suffix": 46
+      },
+      "total": 46,
+      "unique": 46
+    },
+    "fastly": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/fastly.json",
+          "sha256": "ca36ce0c0208594781eda8daad026b202911917f6541559892eb9b8b6a323f33"
+        },
+        "subnets": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/subnets/fastly.lst",
+          "sha256": "e1f68b3892d0130ed38e119cfb30da3b9c5fc43e52e16d785838505e7dbe698d"
+        }
+      },
+      "counts": {
+        "domain_suffix": 9,
+        "ip_cidr": 95
+      },
+      "total": 104,
+      "unique": 104
+    },
+    "figma_adobe": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/figma_adobe.json",
+          "sha256": "f96550c738fde7ac01b6797fb3ee0921a2d7b0202f165c177e0816b436ddf105"
+        }
+      },
+      "counts": {
+        "domain": 3,
+        "domain_suffix": 174
+      },
+      "total": 177,
+      "unique": 177
+    },
     "geoblock": {
       "files": {
         "json": {
@@ -150,6 +293,34 @@
       },
       "total": 61,
       "unique": 61
+    },
+    "google_ai": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/google_ai.json",
+          "sha256": "4b6fb8f158fce6f047c997fdd344aeb64f07165c4762b38dadedde367f4f021b"
+        }
+      },
+      "counts": {
+        "domain": 3,
+        "domain_suffix": 56
+      },
+      "total": 59,
+      "unique": 59
+    },
+    "google_play": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/google_play.json",
+          "sha256": "ac565bda6bc9acb10a509534d9d6569944bb9fc0dfeed9bbb161cc2c51c154c1"
+        }
+      },
+      "counts": {
+        "domain_regex": 2,
+        "domain_suffix": 25
+      },
+      "total": 27,
+      "unique": 27
     },
     "hetzner": {
       "files": {
@@ -181,6 +352,19 @@
       "total": 49,
       "unique": 49
     },
+    "kimi": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/kimi.json",
+          "sha256": "89b9edc7c1a6b76981f5d9894ac11274e09096d6f1f0cd4eadb09bdccb08705b"
+        }
+      },
+      "counts": {
+        "domain_suffix": 11
+      },
+      "total": 11,
+      "unique": 11
+    },
     "meta": {
       "files": {
         "json": {
@@ -200,6 +384,61 @@
       "total": 611,
       "unique": 611
     },
+    "midjourney": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/midjourney.json",
+          "sha256": "ac9964ba9e9c5e61b4b5e63c5ae5ce0777919b018f0d9339b0dbb1c951d8cfb0"
+        }
+      },
+      "counts": {
+        "domain_suffix": 42
+      },
+      "total": 42,
+      "unique": 42
+    },
+    "news": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/news.json",
+          "sha256": "561755c45a0c0cabedc37d2c0ec51ce325214ca7c33748a4e5ade30acf751459"
+        }
+      },
+      "counts": {
+        "domain": 16,
+        "domain_suffix": 288
+      },
+      "total": 304,
+      "unique": 304
+    },
+    "openai": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/openai.json",
+          "sha256": "3f3f79030a0297d0786dc9c77a8a6996434fef15911319769bef6b577d9f9130"
+        }
+      },
+      "counts": {
+        "domain": 6,
+        "domain_regex": 1,
+        "domain_suffix": 16
+      },
+      "total": 23,
+      "unique": 23
+    },
+    "openrouter": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/openrouter.json",
+          "sha256": "6ff2ba31fc986bac69f67234fd9393c3bafc0c85eeff7c65f1cbff7e0721cc23"
+        }
+      },
+      "counts": {
+        "domain_suffix": 32
+      },
+      "total": 32,
+      "unique": 32
+    },
     "ovh": {
       "files": {
         "json": {
@@ -216,6 +455,32 @@
       },
       "total": 739,
       "unique": 739
+    },
+    "perplexity": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/perplexity.json",
+          "sha256": "e817d127691134b838c83bf19e3226a0e7f85fe9813e426ca15decbc5e011750"
+        }
+      },
+      "counts": {
+        "domain_suffix": 11
+      },
+      "total": 11,
+      "unique": 11
+    },
+    "qwen": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/qwen.json",
+          "sha256": "618d8cbc0b067b426ae36d29568739717b32b5efe5eb727f41965fd2085d6150"
+        }
+      },
+      "counts": {
+        "domain_suffix": 5
+      },
+      "total": 5,
+      "unique": 5
     },
     "reddit": {
       "files": {
@@ -386,6 +651,19 @@
       "total": 9,
       "unique": 9
     },
+    "xai": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/xai.json",
+          "sha256": "ba1048718f78e89b42927344040858a0a2712162f2fd00e13d15d53feed5135a"
+        }
+      },
+      "counts": {
+        "domain_suffix": 6
+      },
+      "total": 6,
+      "unique": 6
+    },
     "youtube": {
       "files": {
         "json": {
@@ -398,583 +676,151 @@
       },
       "total": 182,
       "unique": 182
+    },
+    "youtube_images": {
+      "files": {
+        "json": {
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/dff59c28d828c2ccb64c12b49af248322ecf1cd3/release/json/youtube_images.json",
+          "sha256": "3ed0f79819ab966cb989f540f08d14d8f2f2c4bdd8b96e9aef48ea2523d22d79"
+        }
+      },
+      "counts": {
+        "domain_suffix": 12
+      },
+      "total": 12,
+      "unique": 12
     }
   },
   "local_sources": {
-    "youtube": "https://music.youtube.com/",
-    "signal": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings",
-    "opencode": "https://opencode.ai/docs/providers/"
+    "youtube": [
+      "https://music.youtube.com/"
+    ],
+    "capcut": [
+      "https://www.capcut.com/",
+      "https://www.pippit.ai/"
+    ],
+    "podcasts": [
+      "https://meduza.io/rss/podcasts/meduza-v-kurse",
+      "https://meduza.io/rss/podcasts/tekst-nedeli",
+      "https://libolibo.ru/nopravilno",
+      "https://feeds.transistor.fm/d5dbb520-591e-4288-a82e-15debf3ff13f",
+      "https://transistor.fm/security/"
+    ],
+    "github_actions": [
+      "https://docs.github.com/en/actions/reference/runners/self-hosted-runners#communication",
+      "https://github.com/Dushnilin/tachyon-lists/blob/main/release/json/github.json"
+    ],
+    "independent_media": [
+      "https://github.com/Dushnilin/tachyon-lists/blob/main/release/json/news.json",
+      "https://www.themoscowtimes.com/2025/12/17/roskomnadzor-seizes-domains-including-moscowtimesru-without-court-order-a91464"
+    ],
+    "messaging_networks": [
+      "https://www.peeringdb.com/net?asn=32934",
+      "https://core.telegram.org/resources/cidr.txt"
+    ],
+    "whatsapp_as11917": [
+      "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS11917",
+      "https://rdap.arin.net/registry/autnum/11917"
+    ]
   },
   "lists": {
     "universal": {
-      "title": "Universal — домены",
-      "group": "Universal",
+      "title": "Russia Smart Routing",
+      "group": "Russia Smart Routing",
       "sources": [
         "russia_inside",
         "block",
         "geoblock",
         "refilter",
-        "antifilter"
+        "antifilter",
+        "youtube",
+        "youtube_images",
+        "spotify",
+        "telegram",
+        "meta",
+        "whatsapp",
+        "twitter",
+        "ai_all",
+        "ai_video",
+        "ai_cloud_gpu",
+        "figma_adobe",
+        "openai",
+        "anthropic",
+        "google_ai",
+        "xai",
+        "openrouter",
+        "cursor",
+        "perplexity",
+        "copilot",
+        "deepseek",
+        "qwen",
+        "kimi",
+        "midjourney",
+        "elevenlabs",
+        "github",
+        "news",
+        "local:youtube",
+        "local:capcut",
+        "local:podcasts",
+        "local:github_actions",
+        "local:independent_media"
       ],
       "input_counts": {
+        "domain": 93,
         "domain_keyword": 210,
-        "domain_regex": 10,
-        "domain_suffix": 148768
+        "domain_regex": 15,
+        "domain_suffix": 150905
       },
-      "input_unique": 74252,
-      "total": 74138,
+      "input_unique": 75660,
+      "total": 75414,
       "counts": {
-        "domain_regex": 5,
-        "domain_suffix": 74133
+        "domain": 78,
+        "domain_regex": 8,
+        "domain_suffix": 75328
       },
-      "negative_masks": 740,
-      "excluded": 114,
+      "negative_masks": 956,
+      "excluded": 246,
       "examples": [
-        "domain_regex:(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
-        "domain_regex:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
-        "domain_regex:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
-        "domain_regex:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
-        "domain_regex:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+        "domain:adobeereg.com",
+        "domain:aod-pod-uk-live.akamaized.net",
+        "domain:appsgenaiserver-pa.clients.google.com",
+        "domain:appsgenaiserver-pa.googleapis.com",
+        "domain:as-dash-uk-live.akamaized.net"
       ],
       "files": {
         "srs": {
           "path": "universal.srs",
-          "sha256": "0deb2e6217694b4731628d6b08f773f49ce0c9f23fa02e8fcec8239ad612d3f5",
-          "bytes": 470020
+          "sha256": "27661c3b560566f724637cf213d040ab65948114aec106f640f5670bf7f450c4",
+          "bytes": 479357
         },
         "lst": {
           "path": "universal.lst",
-          "sha256": "b7474f40c1ba9fde906cd4d425a37c889c065488510699ea908d9d0805955726",
-          "bytes": 2227369
+          "sha256": "7e31cf6cd4ab6286ac4f9b3ddb4202d0cf3fc63fd1266a464cb2f1307c71beb9",
+          "bytes": 2274518
         },
         "json": {
           "path": "universal.json",
-          "sha256": "142852f847c230ba74da2e11c6ab73e690d6065627a116efab5ed24a60d8fc2b",
-          "bytes": 2296658
+          "sha256": "b863b7a4ed7507671ade74873c25646f2fb8ef4474ce2d161f55db3569990b18",
+          "bytes": 2344233
         }
       }
     },
-    "youtube": {
-      "title": "YouTube и YouTube Music",
-      "group": "Services",
-      "sources": [
-        "youtube",
-        "local:youtube"
-      ],
-      "input_counts": {
-        "domain_suffix": 183
-      },
-      "input_unique": 183,
-      "total": 183,
-      "counts": {
-        "domain_suffix": 183
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:ggpht.cn",
-        "domain_suffix:ggpht.com",
-        "domain_suffix:googlevideo.com",
-        "domain_suffix:jnn-pa.googleapis.com",
-        "domain_suffix:lh3.googleusercontent.com"
-      ],
-      "files": {
-        "srs": {
-          "path": "youtube.srs",
-          "sha256": "7f5d9168fda2b6b197cdf61ad79c18898b8986040da69cc811d3702206b17b87",
-          "bytes": 1214
-        },
-        "lst": {
-          "path": "youtube.lst",
-          "sha256": "eed2b1f927a2b40ed58f6ec4bdffa84a5dc8c91a9deada60108ffeab11f7d7c0",
-          "bytes": 5078
-        },
-        "json": {
-          "path": "youtube.json",
-          "sha256": "4f4eca736bcf99573d89038020aaa942e1da30b3795a2f040a6bd791ca50dcd8",
-          "bytes": 4610
-        }
-      }
-    },
-    "telegram": {
-      "title": "Telegram",
-      "group": "Services",
-      "sources": [
-        "telegram"
-      ],
-      "input_counts": {
-        "domain_suffix": 27
-      },
-      "input_unique": 27,
-      "total": 27,
-      "counts": {
-        "domain_suffix": 27
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:api.imem.app",
-        "domain_suffix:api.swiftgram.app",
-        "domain_suffix:cdn-telegram.org",
-        "domain_suffix:comments.app",
-        "domain_suffix:contest.com"
-      ],
-      "files": {
-        "srs": {
-          "path": "telegram.srs",
-          "sha256": "946ba03a9a26bd8e961624c1ba0994df689ddb4f0f2a099ef8d095a3b4acf7b5",
-          "bytes": 295
-        },
-        "lst": {
-          "path": "telegram.lst",
-          "sha256": "8d0e2751784c9ef6278ab9b5817eb498107e5be3e85e6888c4c81650c8aeee39",
-          "bytes": 709
-        },
-        "json": {
-          "path": "telegram.json",
-          "sha256": "d4332a58625054d9e75a4e73ed50bea66f1617c956afa2132e13baffaab708b7",
-          "bytes": 709
-        }
-      }
-    },
-    "discord": {
-      "title": "Discord",
-      "group": "Services",
-      "sources": [
-        "discord"
-      ],
-      "input_counts": {
-        "domain": 2,
-        "domain_suffix": 27
-      },
-      "input_unique": 29,
-      "total": 29,
-      "counts": {
-        "domain": 2,
-        "domain_suffix": 27
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain:discord-attachments-uploads-prd.storage.googleapis.com",
-        "domain:hammerandchisel.ssl.zendesk.com",
-        "domain_suffix:airhorn.solutions",
-        "domain_suffix:airhornbot.com",
-        "domain_suffix:bigbeans.solutions"
-      ],
-      "files": {
-        "srs": {
-          "path": "discord.srs",
-          "sha256": "18433a1ac5d3d0156b7645449f3d046dc094018e5632973ac8013dfcc469e1e2",
-          "bytes": 416
-        },
-        "lst": {
-          "path": "discord.lst",
-          "sha256": "d9326e90e13e1952572e93ea0b0c93f2ebade0667416142481772c308adcd395",
-          "bytes": 898
-        },
-        "json": {
-          "path": "discord.json",
-          "sha256": "af354d1b9be751f630673b368cccca8065bd72584cc7ae529286c4db6715bfc9",
-          "bytes": 932
-        }
-      }
-    },
-    "ai_all": {
-      "title": "AI",
-      "group": "Services",
-      "sources": [
-        "ai_all"
-      ],
-      "input_counts": {
-        "domain": 14,
-        "domain_regex": 1,
-        "domain_suffix": 441
-      },
-      "input_unique": 456,
-      "total": 456,
-      "counts": {
-        "domain": 14,
-        "domain_regex": 1,
-        "domain_suffix": 441
-      },
-      "negative_masks": 740,
-      "excluded": 0,
-      "examples": [
-        "domain:appsgenaiserver-pa.clients.google.com",
-        "domain:appsgenaiserver-pa.googleapis.com",
-        "domain:copilot-telemetry-service.githubusercontent.com",
-        "domain:copilot-telemetry.githubusercontent.com",
-        "domain:geminiweb-pa.clients.google.com"
-      ],
-      "files": {
-        "srs": {
-          "path": "ai_all.srs",
-          "sha256": "3b2f498591116f5d5ecde5c26941dd8c10d14a0898884932b93b47623f18f447",
-          "bytes": 8433
-        },
-        "lst": {
-          "path": "ai_all.lst",
-          "sha256": "2eec93101a9f33102eb38fc9c9faae83b6fbf51dc824b60481aff58a4b01f770",
-          "bytes": 38149
-        },
-        "json": {
-          "path": "ai_all.json",
-          "sha256": "2cc2db3d6f5ad018d59a6aa77c35e6edaed46d84e608102ba8562c218373b23b",
-          "bytes": 33870
-        }
-      }
-    },
-    "meta": {
-      "title": "Meta",
-      "group": "Services",
-      "sources": [
-        "meta"
-      ],
-      "input_counts": {
-        "domain": 1,
-        "domain_suffix": 486
-      },
-      "input_unique": 487,
-      "total": 487,
-      "counts": {
-        "domain": 1,
-        "domain_suffix": 486
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain:fbcdn-a.akamaihd.net",
-        "domain_suffix:aboutfacebook.com",
-        "domain_suffix:accessfacebookfromschool.com",
-        "domain_suffix:acebooik.com",
-        "domain_suffix:acebook.com"
-      ],
-      "files": {
-        "srs": {
-          "path": "meta.srs",
-          "sha256": "f4f23c0079e361de3be9f2e7127310d21a0360bb2a4cb798a74866e63e603154",
-          "bytes": 3801
-        },
-        "lst": {
-          "path": "meta.lst",
-          "sha256": "01225eefd1a31de7ac553ee2982024c9d3fd5d9b3022a648f9cbde0e6dc95468",
-          "bytes": 14650
-        },
-        "json": {
-          "path": "meta.json",
-          "sha256": "00f050984ca945e74a2bbafa309f28564c65638f6702856dddb71fdb978685a5",
-          "bytes": 13303
-        }
-      }
-    },
-    "whatsapp": {
-      "title": "WhatsApp",
-      "group": "Services",
-      "sources": [
-        "whatsapp"
-      ],
-      "input_counts": {
-        "domain_suffix": 9
-      },
-      "input_unique": 9,
-      "total": 9,
-      "counts": {
-        "domain_suffix": 9
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:wa.me",
-        "domain_suffix:whatsapp-plus.net",
-        "domain_suffix:whatsapp.cc",
-        "domain_suffix:whatsapp.com",
-        "domain_suffix:whatsapp.info"
-      ],
-      "files": {
-        "srs": {
-          "path": "whatsapp.srs",
-          "sha256": "406f04e5d4fbe969e6177067163d781a3dd3dc8ddcff346451cbd7a2f6d51255",
-          "bytes": 145
-        },
-        "lst": {
-          "path": "whatsapp.lst",
-          "sha256": "d836fd8395c56bcc90a6fa034c7d2069d8df1814b046c3935f7c9f73c38ca6a8",
-          "bytes": 245
-        },
-        "json": {
-          "path": "whatsapp.json",
-          "sha256": "9bf597566f45397b3b48da4ecbbdd9ffaa3f770992b09550b1e59e71fcab5182",
-          "bytes": 299
-        }
-      }
-    },
-    "signal": {
-      "title": "Signal",
-      "group": "Services",
-      "sources": [
-        "local:signal"
-      ],
-      "input_counts": {
-        "domain_suffix": 6
-      },
-      "input_unique": 6,
-      "total": 6,
-      "counts": {
-        "domain_suffix": 6
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:signal.art",
-        "domain_suffix:signal.group",
-        "domain_suffix:signal.link",
-        "domain_suffix:signal.me",
-        "domain_suffix:signal.org"
-      ],
-      "files": {
-        "srs": {
-          "path": "signal.srs",
-          "sha256": "83508692e90ecc9e0374f7ed6b5c5765a5cb9c2769b0d1d47549dbefa9818794",
-          "bytes": 107
-        },
-        "lst": {
-          "path": "signal.lst",
-          "sha256": "1d4c33ae27f4c7272da6f03ccb6c5048c476419bbc7b56eb78abfcc13e5d54cc",
-          "bytes": 153
-        },
-        "json": {
-          "path": "signal.json",
-          "sha256": "94f9d2aa814a1d699b53d6c0c8656abeb6d1d49e9930d65df7a62df6b3e0aae6",
-          "bytes": 216
-        }
-      }
-    },
-    "github": {
-      "title": "GitHub",
-      "group": "Services",
-      "sources": [
-        "github"
-      ],
-      "input_counts": {
-        "domain": 27,
-        "domain_regex": 1,
-        "domain_suffix": 33
-      },
-      "input_unique": 61,
-      "total": 60,
-      "counts": {
-        "domain": 27,
-        "domain_regex": 1,
-        "domain_suffix": 32
-      },
-      "negative_masks": 740,
-      "excluded": 1,
-      "examples": [
-        "domain:copilotprodattachments.blob.core.windows.net",
-        "domain:github-production-release-asset-2e65be.s3.amazonaws.com",
-        "domain:github-production-repository-file-5c1aeb.s3.amazonaws.com",
-        "domain:github-production-repository-image-32fea6.s3.amazonaws.com",
-        "domain:github-production-upload-manifest-file-7fdce7.s3.amazonaws.com"
-      ],
-      "files": {
-        "srs": {
-          "path": "github.srs",
-          "sha256": "c9450e5b2b15c51a2829b76b6bf96955bf63037def0c1413caef934a9e8b6604",
-          "bytes": 5575
-        },
-        "lst": {
-          "path": "github.lst",
-          "sha256": "2bd22d31dc1198837472f3bb44777fc8ab9886ffe81c3662b356954ab74b4e4e",
-          "bytes": 27551
-        },
-        "json": {
-          "path": "github.json",
-          "sha256": "cb898e5b769a51bf4bbfa699f2aae18b40131d716ef4770fb37ca1c71339f422",
-          "bytes": 22965
-        }
-      }
-    },
-    "opencode": {
-      "title": "OpenCode",
-      "group": "Services",
-      "sources": [
-        "local:opencode"
-      ],
-      "input_counts": {
-        "domain_suffix": 1
-      },
-      "input_unique": 1,
-      "total": 1,
-      "counts": {
-        "domain_suffix": 1
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:opencode.ai"
-      ],
-      "files": {
-        "srs": {
-          "path": "opencode.srs",
-          "sha256": "b493222b5e66a8bb7aa5374156b9939aa9ee478088a5e18a67d891767a70ebc6",
-          "bytes": 46
-        },
-        "lst": {
-          "path": "opencode.lst",
-          "sha256": "8f3363308e212004bd4926f12083fdcd94c0366a94fc82519a8344ea31c67754",
-          "bytes": 26
-        },
-        "json": {
-          "path": "opencode.json",
-          "sha256": "ffe14936115a5d927af794da30640b64dc3db480cb87e1ec34d68c3aaa596934",
-          "bytes": 104
-        }
-      }
-    },
-    "huggingface": {
-      "title": "Hugging Face",
-      "group": "Services",
-      "sources": [
-        "huggingface"
-      ],
-      "input_counts": {
-        "domain_suffix": 49
-      },
-      "input_unique": 49,
-      "total": 49,
-      "counts": {
-        "domain_suffix": 49
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:agnai.chat",
-        "domain_suffix:aidungeon.com",
-        "domain_suffix:allenai.org",
-        "domain_suffix:anythingllm.com",
-        "domain_suffix:c.ai"
-      ],
-      "files": {
-        "srs": {
-          "path": "huggingface.srs",
-          "sha256": "6721412a332a9e22ec7e394528db740ec0632684adc79e8f02ce7f1cba2a3c5e",
-          "bytes": 477
-        },
-        "lst": {
-          "path": "huggingface.lst",
-          "sha256": "42879011951e522ca3a8ced224f921f108cdebd752483a2e6dc35cbe6e5bbd86",
-          "bytes": 1286
-        },
-        "json": {
-          "path": "huggingface.json",
-          "sha256": "ec897945fb325a3af065309ee024e80046f4a27f0261be80c03209e3011da09f",
-          "bytes": 1220
-        }
-      }
-    },
-    "social": {
-      "title": "X и Reddit",
-      "group": "Services",
-      "sources": [
-        "twitter",
-        "reddit"
-      ],
-      "input_counts": {
-        "domain_suffix": 38
-      },
-      "input_unique": 38,
-      "total": 38,
-      "counts": {
-        "domain_suffix": 38
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain_suffix:bsky.app",
-        "domain_suffix:bsky.social",
-        "domain_suffix:cms-twdigitalassets.com",
-        "domain_suffix:mastodon.social",
-        "domain_suffix:periscope.tv"
-      ],
-      "files": {
-        "srs": {
-          "path": "social.srs",
-          "sha256": "9b81785946867ae55d55dfb3fa4546a7f17e2b703e5e7f56b0a2e0c586ec579c",
-          "bytes": 410
-        },
-        "lst": {
-          "path": "social.lst",
-          "sha256": "87a28e97d5cda223110cd20358e269f7badab226b12420b3464d4f6ec2788ecf",
-          "bytes": 1057
-        },
-        "json": {
-          "path": "social.json",
-          "sha256": "efc5781ac943abc752388301ebaac5d96c9fb56139ce163d29b4a87ad489e5c7",
-          "bytes": 1024
-        }
-      }
-    },
-    "media": {
-      "title": "Spotify, Twitch и TikTok",
-      "group": "Services",
-      "sources": [
-        "spotify",
-        "twitch",
-        "tiktok"
-      ],
-      "input_counts": {
-        "domain": 10,
-        "domain_suffix": 107
-      },
-      "input_unique": 117,
-      "total": 117,
-      "counts": {
-        "domain": 10,
-        "domain_suffix": 107
-      },
-      "negative_masks": 0,
-      "excluded": 0,
-      "examples": [
-        "domain:audio-ak-spotify-com.akamaized.net",
-        "domain:audio4-ak-spotify-com.akamaized.net",
-        "domain:cdn-spotify-experiments.conductrics.com",
-        "domain:d1ndex63qxojbr.cloudfront.net",
-        "domain:d3stzm2eumvgb4.cloudfront.net"
-      ],
-      "files": {
-        "srs": {
-          "path": "media.srs",
-          "sha256": "c5e08af7f93080c1f3930417bbd86c620a9375bc031165f506bdfcdc5dfb8ffc",
-          "bytes": 1284
-        },
-        "lst": {
-          "path": "media.lst",
-          "sha256": "70a73f48855c6355582e204d5f44227f3af57367b066c5aa996e07cca9d8bc1a",
-          "bytes": 4000
-        },
-        "json": {
-          "path": "media.json",
-          "sha256": "cc372e3af9a5702c1fb2995380760882483c03b25838945fb81742f98eaaa161",
-          "bytes": 3826
-        }
-      }
-    },
-    "essential_ip": {
-      "title": "Essential IP — Telegram, Discord, Meta",
-      "group": "Essential IP",
+    "service_ip": {
+      "title": "Service IP",
+      "group": "Russia Smart Routing",
       "sources": [
         "telegram",
-        "discord",
-        "meta"
+        "meta",
+        "twitter",
+        "local:whatsapp_as11917"
       ],
       "input_counts": {
-        "ip_cidr": 593
+        "ip_cidr": 286
       },
-      "input_unique": 593,
-      "total": 593,
+      "input_unique": 286,
+      "total": 162,
       "counts": {
-        "ip_cidr": 593
+        "ip_cidr": 162
       },
       "negative_masks": 0,
       "excluded": 0,
@@ -987,528 +833,84 @@
       ],
       "files": {
         "srs": {
-          "path": "essential_ip.srs",
-          "sha256": "01d6807021f9a8bf861e2fff5eacc673f6e20d8c9ebdd76d07eec6e227d434c9",
-          "bytes": 2241
+          "path": "service_ip.srs",
+          "sha256": "cfa5ea5d5dcbcf492f07a51ffd2b6828d89578009f11108f1348cfa0fe5e22f4",
+          "bytes": 776
         },
         "lst": {
-          "path": "essential_ip.lst",
-          "sha256": "f6581974cbb670bbaeddd1d5c745a66d765cda7df4fa79c2edb6fac99ab92e49",
-          "bytes": 14857
+          "path": "service_ip.lst",
+          "sha256": "08e4be32218f868039bece1f7bc8f522e4986ee59c07da58597128f2e5f49b93",
+          "bytes": 4056
         },
         "json": {
-          "path": "essential_ip.json",
-          "sha256": "26dba4e24b3908e67b8a321daaa0f07086396908b50b62737bff5e7b20438f83",
-          "bytes": 16711
+          "path": "service_ip.json",
+          "sha256": "2afa265e9d2cb793d9f39a643379de32464a04212e0c78faa90bff04117f7c50",
+          "bytes": 4617
         },
         "router_ipv4": {
-          "path": "essential_ip_ipv4.lst",
-          "sha256": "3487535ee61da5347272f7a6c9c41a229eb63452e8fc4db3945a889313d16ad6",
-          "bytes": 8788
-        }
-      }
-    },
-    "extended_ip": {
-      "title": "Extended IP — опционально",
-      "group": "Extended IP",
-      "sources": [
-        "refilter",
-        "antifilter",
-        "twitter"
-      ],
-      "input_counts": {
-        "ip_cidr": 14483
-      },
-      "input_unique": 14272,
-      "total": 11903,
-      "counts": {
-        "ip_cidr": 11903
-      },
-      "negative_masks": 0,
-      "excluded": 1799,
-      "examples": [
-        "ip_cidr:100.22.43.82/32",
-        "ip_cidr:100.22.76.5/32",
-        "ip_cidr:100.24.168.106/32",
-        "ip_cidr:100.24.208.97/32",
-        "ip_cidr:100.27.128.162/32"
-      ],
-      "files": {
-        "srs": {
-          "path": "extended_ip.srs",
-          "sha256": "c2427bc9ca7030c71bce4b3a7afbb9b1473251d585eafcd41e148020fdc207a4",
-          "bytes": 34785
-        },
-        "lst": {
-          "path": "extended_ip.lst",
-          "sha256": "5b423b639a3b2a16b9f369b06be2b76edb85306141fbfb049b144dafa39fd041",
-          "bytes": 298762
-        },
-        "json": {
-          "path": "extended_ip.json",
-          "sha256": "7dcfd191a061cb4e2fd1557e010f45d7895d9c398ed15aed8ac036a633ecef1d",
-          "bytes": 334546
-        },
-        "router_ipv4": {
-          "path": "extended_ip_ipv4.lst",
-          "sha256": "c011d5afdd7ac6dad63b1a1b3b932b19bac13471b7d5d3d9bb2ae951a0b1dcbd",
-          "bytes": 203478
+          "path": "service_ip_ipv4.lst",
+          "sha256": "3f7dca6891ef7b87524c49f61d570e5b5cc78e2dd03f883db1e0c6835863992b",
+          "bytes": 1723
         }
       }
     }
   },
+  "service_groups": {
+    "video": [
+      "youtube",
+      "youtube_images",
+      "spotify"
+    ],
+    "messaging_social": [
+      "telegram",
+      "meta",
+      "whatsapp",
+      "twitter"
+    ],
+    "ai_creation": [
+      "ai_all",
+      "ai_video",
+      "ai_cloud_gpu",
+      "figma_adobe",
+      "openai",
+      "anthropic",
+      "google_ai",
+      "xai",
+      "openrouter",
+      "cursor",
+      "perplexity",
+      "copilot",
+      "deepseek",
+      "qwen",
+      "kimi",
+      "midjourney",
+      "elevenlabs"
+    ],
+    "development": [
+      "github"
+    ],
+    "news": [
+      "news"
+    ]
+  },
+  "catalog_tiles": 1,
+  "local_ip_snapshot": {
+    "whatsapp_as11917": "2026-12-05T00:00:00Z"
+  },
+  "policy_file": "policy.json",
   "list_exact_overlap": {
     "universal": {
-      "universal": 74138,
-      "youtube": 15,
-      "telegram": 13,
-      "discord": 22,
-      "ai_all": 102,
-      "meta": 11,
-      "whatsapp": 9,
-      "signal": 2,
-      "github": 1,
-      "opencode": 1,
-      "huggingface": 4,
-      "social": 14,
-      "media": 53,
-      "essential_ip": 0,
-      "extended_ip": 0
+      "universal": 75414,
+      "service_ip": 0
     },
-    "youtube": {
-      "universal": 15,
-      "youtube": 183,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "telegram": {
-      "universal": 13,
-      "youtube": 0,
-      "telegram": 27,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "discord": {
-      "universal": 22,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 29,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "ai_all": {
-      "universal": 102,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 456,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 3,
-      "opencode": 1,
-      "huggingface": 49,
-      "social": 0,
-      "media": 1,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "meta": {
-      "universal": 11,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 487,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "whatsapp": {
-      "universal": 9,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 9,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "signal": {
-      "universal": 2,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 6,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "github": {
-      "universal": 1,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 3,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 60,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "opencode": {
-      "universal": 1,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 1,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 1,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "huggingface": {
-      "universal": 4,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 49,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 49,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "social": {
-      "universal": 14,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 38,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "media": {
-      "universal": 53,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 1,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 117,
-      "essential_ip": 0,
-      "extended_ip": 0
-    },
-    "essential_ip": {
+    "service_ip": {
       "universal": 0,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 593,
-      "extended_ip": 0
-    },
-    "extended_ip": {
-      "universal": 0,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0,
-      "essential_ip": 0,
-      "extended_ip": 11903
+      "service_ip": 162
     }
   },
   "positive_domain_coverage_ignoring_masks_and_regex": {
     "universal": {
-      "universal": 74133,
-      "youtube": 15,
-      "telegram": 13,
-      "discord": 24,
-      "ai_all": 110,
-      "meta": 12,
-      "whatsapp": 9,
-      "signal": 2,
-      "github": 4,
-      "opencode": 1,
-      "huggingface": 5,
-      "social": 21,
-      "media": 58
-    },
-    "youtube": {
-      "universal": 18,
-      "youtube": 183,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "telegram": {
-      "universal": 13,
-      "youtube": 0,
-      "telegram": 27,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "discord": {
-      "universal": 24,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 29,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "ai_all": {
-      "universal": 111,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 455,
-      "meta": 2,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 6,
-      "opencode": 1,
-      "huggingface": 49,
-      "social": 1,
-      "media": 1
-    },
-    "meta": {
-      "universal": 11,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 487,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "whatsapp": {
-      "universal": 9,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 9,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "signal": {
-      "universal": 2,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 6,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "github": {
-      "universal": 2,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 4,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 59,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "opencode": {
-      "universal": 1,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 1,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 1,
-      "huggingface": 0,
-      "social": 0,
-      "media": 0
-    },
-    "huggingface": {
-      "universal": 4,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 49,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 49,
-      "social": 0,
-      "media": 0
-    },
-    "social": {
-      "universal": 14,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 0,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 38,
-      "media": 0
-    },
-    "media": {
-      "universal": 61,
-      "youtube": 0,
-      "telegram": 0,
-      "discord": 0,
-      "ai_all": 1,
-      "meta": 0,
-      "whatsapp": 0,
-      "signal": 0,
-      "github": 0,
-      "opencode": 0,
-      "huggingface": 0,
-      "social": 0,
-      "media": 117
+      "universal": 75406
     }
   },
   "regional_exact_overlap": {
