@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "built_at": "2026-12-05T03:37:32.749367+00:00",
+  "built_at": "2026-12-05T03:42:15.600412+00:00",
   "upstream_commit": "dff59c28d828c2ccb64c12b49af248322ecf1cd3",
   "upstream_generated_at": "2026-12-04T20:46:43Z",
   "compiler": "sing-box version 1.12.14",
@@ -721,6 +721,19 @@
     "whatsapp_as11917": [
       "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS11917",
       "https://rdap.arin.net/registry/autnum/11917"
+    ],
+    "podcast_platforms": [
+      "https://podcasters.apple.com/support/5108-how-apple-podcasts-distributes-your-shows-to-listeners",
+      "https://podcasters.apple.com/partner-search",
+      "https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html",
+      "https://antennapod.org/documentation/getting-started/subscribe",
+      "https://support.spotify.com/us/creators/article/importing-your-episodes-from-another-host/",
+      "https://transistor.fm/security/",
+      "https://help.soundcloud.com/hc/en-us/articles/31378915079963-Set-Up-Your-Podcast-s-RSS-Feed",
+      "https://jwlabs.ai/4a/privacy/",
+      "https://github.com/Dushnilin/tachyon-lists/blob/main/release/json/podcasts_radio.json",
+      "https://podcasters.amazon.com/about",
+      "https://music.amazon.com/podcasts"
     ]
   },
   "lists": {
@@ -763,45 +776,46 @@
         "local:capcut",
         "local:podcasts",
         "local:github_actions",
-        "local:independent_media"
+        "local:independent_media",
+        "local:podcast_platforms"
       ],
       "input_counts": {
-        "domain": 93,
+        "domain": 105,
         "domain_keyword": 210,
         "domain_regex": 15,
-        "domain_suffix": 150905
+        "domain_suffix": 150966
       },
-      "input_unique": 75660,
-      "total": 75414,
+      "input_unique": 75730,
+      "total": 75484,
       "counts": {
-        "domain": 78,
+        "domain": 90,
         "domain_regex": 8,
-        "domain_suffix": 75328
+        "domain_suffix": 75386
       },
       "negative_masks": 956,
       "excluded": 246,
       "examples": [
         "domain:adobeereg.com",
         "domain:aod-pod-uk-live.akamaized.net",
+        "domain:api.soundcloud.com",
         "domain:appsgenaiserver-pa.clients.google.com",
-        "domain:appsgenaiserver-pa.googleapis.com",
-        "domain:as-dash-uk-live.akamaized.net"
+        "domain:appsgenaiserver-pa.googleapis.com"
       ],
       "files": {
         "srs": {
           "path": "universal.srs",
-          "sha256": "27661c3b560566f724637cf213d040ab65948114aec106f640f5670bf7f450c4",
-          "bytes": 479357
+          "sha256": "ddd3175f8badaf2ae735a0dfa7354d8040e5994e4644814626163b54bd2deff3",
+          "bytes": 479704
         },
         "lst": {
           "path": "universal.lst",
-          "sha256": "7e31cf6cd4ab6286ac4f9b3ddb4202d0cf3fc63fd1266a464cb2f1307c71beb9",
-          "bytes": 2274518
+          "sha256": "d6e69b84e6237f035b63e58da61ae8de107d96937d8198713042e02f5d98b0ef",
+          "bytes": 2276400
         },
         "json": {
           "path": "universal.json",
-          "sha256": "b863b7a4ed7507671ade74873c25646f2fb8ef4474ce2d161f55db3569990b18",
-          "bytes": 2344233
+          "sha256": "07315e68fe51c4cd43417ba9b2193991503c894004302171e3e6920be91e1766",
+          "bytes": 2346269
         }
       }
     },
@@ -900,7 +914,7 @@
   "policy_file": "policy.json",
   "list_exact_overlap": {
     "universal": {
-      "universal": 75414,
+      "universal": 75484,
       "service_ip": 0
     },
     "service_ip": {
@@ -910,7 +924,7 @@
   },
   "positive_domain_coverage_ignoring_masks_and_regex": {
     "universal": {
-      "universal": 75406
+      "universal": 75476
     }
   },
   "regional_exact_overlap": {

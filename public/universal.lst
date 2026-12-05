@@ -1,5 +1,6 @@
 domain:adobeereg.com
 domain:aod-pod-uk-live.akamaized.net
+domain:api.soundcloud.com
 domain:appsgenaiserver-pa.clients.google.com
 domain:appsgenaiserver-pa.googleapis.com
 domain:as-dash-uk-live.akamaized.net
@@ -10,12 +11,15 @@ domain:audio.transistor.fm
 domain:audio4-ak-spotify-com.akamaized.net
 domain:cdn-spotify-experiments.conductrics.com
 domain:cdn.transistor.fm
+domain:cf-hls-media.sndcdn.com
+domain:cf-media.sndcdn.com
 domain:copilot-telemetry-service.githubusercontent.com
 domain:copilot-telemetry.githubusercontent.com
 domain:copilotprodattachments.blob.core.windows.net
 domain:crl.versign.net
 domain:deutschewelle.h-cdn.com
 domain:fbcdn-a.akamaihd.net
+domain:feeds.soundcloud.com
 domain:feeds.transistor.fm
 domain:geminiweb-pa.clients.google.com
 domain:github-production-release-asset-2e65be.s3.amazonaws.com
@@ -28,7 +32,11 @@ domain:heads4-ak-spotify-com.akamaized.net
 domain:http-intake.logs.us5.datadoghq.com
 domain:img.transistor.fm
 domain:img.transistorcdn.com
+domain:itunes.apple.com
 domain:media.transistor.fm
+domain:music.amazon.co.uk
+domain:music.amazon.com
+domain:music.amazon.de
 domain:news.audio-junction.site
 domain:nopravilno.libsyn.com
 domain:ood.opsource.net
@@ -37,6 +45,10 @@ domain:openaiassets.blob.core.windows.net
 domain:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 domain:openaicom.imgix.net
 domain:openaicomproductionae4b.blob.core.windows.net
+domain:podcasters.amazon.com
+domain:podcastsconnect.apple.com
+domain:prefix.up.audio
+domain:prfx.byspotify.com
 domain:production-copilot-host-westus.webpubsub.azure.com
 domain:production-openaicom-storage.azureedge.net
 domain:productionresultssa0.blob.core.windows.net
@@ -2542,6 +2554,7 @@ domain_suffix:academygeodom.ru
 domain_suffix:academyremonta.ru
 domain_suffix:acadianglobal.com
 domain_suffix:acassel.de
+domain_suffix:acast.com
 domain_suffix:acat-latona.com.ua
 domain_suffix:acb-tv.com
 domain_suffix:acc.cv.ua
@@ -4389,6 +4402,7 @@ domain_suffix:anbentibit-app.com
 domain_suffix:anche-design.ru
 domain_suffix:anchor-bitrowsoft.com
 domain_suffix:anchor-crest.com
+domain_suffix:anchor.fm
 domain_suffix:anchorcapitaequity.com
 domain_suffix:anchorgainlux-app.com
 domain_suffix:anchorgainlux.net
@@ -4741,6 +4755,7 @@ domain_suffix:anteistroy.ru
 domain_suffix:antena.com.ua
 domain_suffix:antenatv.shop
 domain_suffix:antennadv.ru
+domain_suffix:antennapod.org
 domain_suffix:anteymebel.ru
 domain_suffix:anthonysmall.ru
 domain_suffix:anthropic.com
@@ -5356,6 +5371,7 @@ domain_suffix:art-shtor.ru
 domain_suffix:art-terre-mayotte.org
 domain_suffix:art-ulyanovsk.ru
 domain_suffix:art-yoga-place.ru
+domain_suffix:art19.com
 domain_suffix:artamoret.ru
 domain_suffix:artbbs.al
 domain_suffix:artbbs.ws
@@ -5908,6 +5924,7 @@ domain_suffix:audiobook-online.com
 domain_suffix:audiobookbay.lu
 domain_suffix:audiobooks.my1.ru
 domain_suffix:audiobooktorr.org
+domain_suffix:audioboom.com
 domain_suffix:audiobot.net
 domain_suffix:audiobot.one
 domain_suffix:audiobot.pro
@@ -5933,6 +5950,7 @@ domain_suffix:audioknigi.site
 domain_suffix:audioknigionline.com
 domain_suffix:audioknigolub.net
 domain_suffix:audiold.ru
+domain_suffix:audiomeans.fr
 domain_suffix:audiopoisk.com
 domain_suffix:audioscrobbler.com
 domain_suffix:audiostimul.online
@@ -6022,6 +6040,7 @@ domain_suffix:aurousfinance.com
 domain_suffix:aurum.foundation
 domain_suffix:aurumfoundation.io
 domain_suffix:aurumhorizonn.org
+domain_suffix:ausha.co
 domain_suffix:aussiedlerbote.de
 domain_suffix:aussiehunter.org
 domain_suffix:austausch.org
@@ -8999,6 +9018,7 @@ domain_suffix:blscksprut.com
 domain_suffix:blsd.at
 domain_suffix:blto.net
 domain_suffix:bltpandac.com
+domain_suffix:blubrry.com
 domain_suffix:bludexe.org
 domain_suffix:blue-fluffy.ru
 domain_suffix:blue-qubit.net
@@ -10356,6 +10376,7 @@ domain_suffix:buzz-vpn.org
 domain_suffix:buzz.1orbceria1.icu
 domain_suffix:buzz24.klad.cc
 domain_suffix:buzzmedia.icu
+domain_suffix:buzzsprout.com
 domain_suffix:bv-grp.ru
 domain_suffix:bv-trend.com
 domain_suffix:bv.indatab.org
@@ -10785,6 +10806,7 @@ domain_suffix:captainamerica.biz
 domain_suffix:captcha.mega555net013.com
 domain_suffix:captierstrading.com
 domain_suffix:captions.ai
+domain_suffix:captivate.fm
 domain_suffix:capture.tech
 domain_suffix:capuli.org
 domain_suffix:capy-bara.info
@@ -10910,6 +10932,7 @@ domain_suffix:caspiankinoforum.ru
 domain_suffix:casplex.ru
 domain_suffix:castanize.com
 domain_suffix:castanovaax.com
+domain_suffix:castbox.fm
 domain_suffix:casteliora.com
 domain_suffix:castenio.com
 domain_suffix:castenique.com
@@ -10922,6 +10945,7 @@ domain_suffix:castlelady.ru
 domain_suffix:castliva.com
 domain_suffix:castop.net
 domain_suffix:castorslovakia.sk
+domain_suffix:castos.com
 domain_suffix:castro.fm
 domain_suffix:castrovalvalimiteds.com
 domain_suffix:casualclub.com
@@ -11359,6 +11383,7 @@ domain_suffix:charlzen.online
 domain_suffix:charlzen.ru
 domain_suffix:charm-finance.tech
 domain_suffix:charmingmilfs.com
+domain_suffix:chartable.com
 domain_suffix:charter-market.ru
 domain_suffix:charter97.link
 domain_suffix:charter97.org
@@ -11804,6 +11829,7 @@ domain_suffix:chronicclub.cc
 domain_suffix:chronicles.media
 domain_suffix:chronicles.pro
 domain_suffix:chronograph.moscow
+domain_suffix:chrt.fm
 domain_suffix:chryron.com
 domain_suffix:chrysalide-asso.fr
 domain_suffix:chto-skryvaet-ljubov-2024.swezhak.su
@@ -13069,6 +13095,7 @@ domain_suffix:creativesdk.com
 domain_suffix:creativesociety.com
 domain_suffix:creativityalliance.com
 domain_suffix:creator.chaakri.com
+domain_suffix:creators.spotify.com
 domain_suffix:credadoors.ru
 domain_suffix:credixhub.com
 domain_suffix:credly.com
@@ -20055,6 +20082,7 @@ domain_suffix:fireimp.ru
 domain_suffix:firemp3.ru
 domain_suffix:firemp3.xyz
 domain_suffix:firemp4.com
+domain_suffix:fireside.fm
 domain_suffix:firespell.top
 domain_suffix:firetrip.me
 domain_suffix:firetwentydeluxe.top
@@ -21857,6 +21885,7 @@ domain_suffix:fyronexdriftorgpt.net
 domain_suffix:fyrshoper.ru
 domain_suffix:fyvexlabfin-app.com
 domain_suffix:fyvorawixcryptosoft.com
+domain_suffix:fyyd.de
 domain_suffix:fzoz.ru
 domain_suffix:fzref.me
 domain_suffix:g-ac.su
@@ -24100,6 +24129,7 @@ domain_suffix:gplauti.blogspot.com
 domain_suffix:gplnr.su
 domain_suffix:gpniko.ru
 domain_suffix:gpo-planet.com
+domain_suffix:gpodder.net
 domain_suffix:gporn.sosushka.vip
 domain_suffix:gppechory.ru
 domain_suffix:gpress.info
@@ -32979,6 +33009,8 @@ domain_suffix:librusec.online
 domain_suffix:librusec.pro
 domain_suffix:libsdl.org
 domain_suffix:libsoftware.net
+domain_suffix:libsyn.com
+domain_suffix:libsynpro.com
 domain_suffix:libwww.freelibrary.org
 domain_suffix:libzek.club
 domain_suffix:libzik.club
@@ -33278,6 +33310,7 @@ domain_suffix:liskom76.ru
 domain_suffix:list.kovcheg.cc
 domain_suffix:listbolnichnyj.info
 domain_suffix:listen-book.com
+domain_suffix:listennotes.com
 domain_suffix:listentomax.com
 domain_suffix:listerx.com
 domain_suffix:listovku.ru
@@ -35690,6 +35723,7 @@ domain_suffix:maudzelab.online
 domain_suffix:maureendarling.com
 domain_suffix:mautomobile.ru
 domain_suffix:mauzepols.online
+domain_suffix:mave.digital
 domain_suffix:maven.neoforged.net
 domain_suffix:mavens-mind.com
 domain_suffix:maverickcheats.net
@@ -36314,6 +36348,7 @@ domain_suffix:megapeer.vip
 domain_suffix:megapesni.re
 domain_suffix:megapesni.vip
 domain_suffix:megapesnya.one
+domain_suffix:megaphone.fm
 domain_suffix:megapoints.net
 domain_suffix:megapolis-bb.ru
 domain_suffix:megapolis-rc.biz
@@ -42532,6 +42567,9 @@ domain_suffix:omniexpedite.com
 domain_suffix:omnissa.com
 domain_suffix:omnistec.kz
 domain_suffix:omniture.com
+domain_suffix:omny.fm
+domain_suffix:omnycontent.com
+domain_suffix:omnystudio.com
 domain_suffix:omoda-63.ru
 domain_suffix:omoda42.ru
 domain_suffix:omolenko.com
@@ -42893,6 +42931,7 @@ domain_suffix:op.ashoo.blue
 domain_suffix:op.sosushka.vip
 domain_suffix:op21.ru
 domain_suffix:op24.biz
+domain_suffix:op3.dev
 domain_suffix:opa.sosushka.vip
 domain_suffix:opal.google
 domain_suffix:opal.google.com
@@ -43482,6 +43521,7 @@ domain_suffix:ovd.news
 domain_suffix:ovdinfo.legal
 domain_suffix:ovdinfo.org
 domain_suffix:overblends.com
+domain_suffix:overcast.fm
 domain_suffix:overceepen.com
 domain_suffix:overclock-checking-tool.ru
 domain_suffix:overflow24.com
@@ -44089,6 +44129,7 @@ domain_suffix:pd-life.ru
 domain_suffix:pd24.vip
 domain_suffix:pdakino.ru
 domain_suffix:pdalife.com
+domain_suffix:pdcn.co
 domain_suffix:pdd-now.ru
 domain_suffix:pdd25.ru
 domain_suffix:pddknow.ru
@@ -44104,6 +44145,8 @@ domain_suffix:pdfhost.io
 domain_suffix:pdfroom.com
 domain_suffix:pdgb.ru
 domain_suffix:pdq.com
+domain_suffix:pdrl.fm
+domain_suffix:pdst.fm
 domain_suffix:pe.indatab.org
 domain_suffix:pe.leonardgarr.com
 domain_suffix:pe4ki.net
@@ -44613,6 +44656,7 @@ domain_suffix:pin24.ikerim.kz
 domain_suffix:pinata.cloud
 domain_suffix:pinduck.com
 domain_suffix:pineappleink.co
+domain_suffix:pinecast.com
 domain_suffix:pingdom.com
 domain_suffix:pingeon.ru
 domain_suffix:pingvi7.ru
@@ -44989,6 +45033,7 @@ domain_suffix:platona.net
 domain_suffix:platovpn.mom
 domain_suffix:platzi-aihiprex-engine.com
 domain_suffix:plavsksosh2.ru
+domain_suffix:player.fm
 domain_suffix:playersworld.net
 domain_suffix:playground.com
 domain_suffix:playgroundai.com
@@ -45206,6 +45251,7 @@ domain_suffix:pocket9.click
 domain_suffix:pocketapp.org
 domain_suffix:pocketbroker.pw
 domain_suffix:pocketbroker.ru
+domain_suffix:pocketcasts.com
 domain_suffix:pockete-option.com
 domain_suffix:pocketgps.ru
 domain_suffix:pocketltd.com
@@ -45272,6 +45318,8 @@ domain_suffix:podarok-idei.ru
 domain_suffix:podarokzaim.ru
 domain_suffix:podarynki.com
 domain_suffix:podbay.fm
+domain_suffix:podbean.com
+domain_suffix:podbeancdn.com
 domain_suffix:podberi-photik.ru
 domain_suffix:podbor-drive.ru
 domain_suffix:podbor-elena.ru
@@ -45279,11 +45327,21 @@ domain_suffix:podborkin.cc
 domain_suffix:podborkin.com
 domain_suffix:podcast17.com
 domain_suffix:podcastaddict.com
+domain_suffix:podcasters.apple.com
+domain_suffix:podcasters.spotify.com
+domain_suffix:podcastics.com
+domain_suffix:podcastindex.org
 domain_suffix:podcastrus.ru
+domain_suffix:podcasts.apple.com
+domain_suffix:podcasts.com
 domain_suffix:podcasty.polskieradio.pl
+domain_suffix:podchaser.com
 domain_suffix:poddtoppen.se
 domain_suffix:podelisteplom.ru
+domain_suffix:podigee.com
+domain_suffix:podigee.io
 domain_suffix:podii.in.ua
+domain_suffix:podimo.com
 domain_suffix:podium.life
 domain_suffix:podmoskovia.ru
 domain_suffix:podnyatie-urovnya-v-odinochku-animego.ru
@@ -45296,6 +45354,7 @@ domain_suffix:podolsk-drink.moy.su
 domain_suffix:podolsk-news.ru
 domain_suffix:podolsk-pivo.moy.su
 domain_suffix:podolskskorohody.ru
+domain_suffix:podomatic.com
 domain_suffix:podpisany.ru
 domain_suffix:podpol.cc
 domain_suffix:podrobnosti.ua
@@ -45305,6 +45364,7 @@ domain_suffix:podslushano-v-rybinske.net
 domain_suffix:podslushanovrybinskesm.online
 domain_suffix:podss.evosell.ru
 domain_suffix:podtail.com
+domain_suffix:podtrac.com
 domain_suffix:podvorye-nsk.ru
 domain_suffix:podyom.biz
 domain_suffix:poe.com
@@ -47890,6 +47950,7 @@ domain_suffix:prussia-avto.ru
 domain_suffix:pruzhina73.ru
 domain_suffix:prv24.vip
 domain_suffix:prvmskavto.com
+domain_suffix:prx.org
 domain_suffix:pryaniki.su
 domain_suffix:pryfu.com
 domain_suffix:prykarpattya.com
@@ -49336,6 +49397,7 @@ domain_suffix:redbullcrashedice.ru
 domain_suffix:redcams.com.ru
 domain_suffix:redcams.net.ru
 domain_suffix:redcapetown.co.za
+domain_suffix:redcircle.com
 domain_suffix:redcorecanada-system.com
 domain_suffix:redcrossdonation.su
 domain_suffix:redcrossfund.com
@@ -50752,6 +50814,7 @@ domain_suffix:rsoccerstreams.com
 domain_suffix:rsoccerstreams.net
 domain_suffix:rsokna.ru
 domain_suffix:rspkkomi.ru
+domain_suffix:rss.com
 domain_suffix:rstekb.top
 domain_suffix:rstorona.ru
 domain_suffix:rsuzhur.ru
@@ -54992,6 +55055,8 @@ domain_suffix:simp.freehat.cc
 domain_suffix:simp.ru
 domain_suffix:simpcity.cr
 domain_suffix:simpcity.vip
+domain_suffix:simplecast.com
+domain_suffix:simplecastaudio.com
 domain_suffix:simpleexpertoption.com
 domain_suffix:simplemining.net
 domain_suffix:simpleroptionstec.com
@@ -56659,6 +56724,7 @@ domain_suffix:sprc.ru
 domain_suffix:spread-markets.com
 domain_suffix:spreadexs-limited.com
 domain_suffix:spreadthesign.com
+domain_suffix:spreaker.com
 domain_suffix:spress.cc
 domain_suffix:spring-art.info
 domain_suffix:spring-land.ru
@@ -60781,6 +60847,7 @@ domain_suffix:transiki.in
 domain_suffix:transiki.li
 domain_suffix:transikoff.cc
 domain_suffix:transilvaniaai.com
+domain_suffix:transistor.fm
 domain_suffix:transistorcdn.com
 domain_suffix:transjaund.de
 domain_suffix:transjizz.com
@@ -66174,6 +66241,8 @@ domain_suffix:womo.ua
 domain_suffix:womparadise.ru
 domain_suffix:wonderclub.com
 domain_suffix:wonderful-planet.ru
+domain_suffix:wondery.com
+domain_suffix:wonderyplus.com
 domain_suffix:wonderzine.com
 domain_suffix:wondmatex-soft.com
 domain_suffix:wondpatexappsolution.com
@@ -74890,6 +74959,7 @@ domain_suffix:zen-sosi-platform.com
 domain_suffix:zena-osago.ru
 domain_suffix:zenbitpro.com
 domain_suffix:zencafecoffee.com
+domain_suffix:zencastr.com
 domain_suffix:zend2.com
 domain_suffix:zendesk.com
 domain_suffix:zendesk.de

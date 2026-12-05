@@ -51,7 +51,13 @@ def main():
         "github-production-repository-file-5c1aeb.s3.amazonaws.com", "capcut.com", "mon-sg.capcutapi.com",
         "adobe.com", "figma.com", "canva.com", "meduza.io", "zona.media", "theins.ru",
         "news.audio-junction.site", "feeds.transistor.fm", "media.transistor.fm", "audio.transistor.fm",
-        "nopravilno.libsyn.com", "libolibo.ru",
+        "nopravilno.libsyn.com", "libolibo.ru", "podcasts.apple.com", "amp-api.podcasts.apple.com",
+        "applehosted.podcasts.apple.com", "itunes.apple.com", "api.podcastindex.org", "fyyd.de", "gpodder.net",
+        "pocketcasts.com", "overcast.fm", "castbox.fm", "feeds.acast.com", "sphinx.acast.com",
+        "traffic.megaphone.fm", "traffic.omny.fm", "www.omnycontent.com", "cdn.simplecast.com",
+        "rss.art19.com", "content.rss.com", "mcdn.podbean.com", "episodes.captivate.fm",
+        "test.mave.digital", "feeds.soundcloud.com", "podcasters.amazon.com", "music.amazon.com",
+        "dts.podtrac.com", "pdrl.fm", "podcastsconnect.apple.com",
     ):
         check("universal", host, True)
     for host in (
@@ -62,6 +68,8 @@ def main():
         "discord.com", "media.discordapp.net", "signal.org", "opencode.ai", "huggingface.co", "hf.co",
         "gosuslugi.ru", "arbitrary-project.pages.dev", "arbitrary-bucket.amazonaws.com",
         "arbitrary.blob.core.windows.net", "unrelated.webpubsub.azure.com", "googlevideo.com.example.org",
+        "apple.com", "apps.apple.com", "music.apple.com", "buy.itunes.apple.com",
+        "icloud.com", "itunes.apple.com.example.org",
     ):
         check("universal", host, False)
     for address in ("149.154.160.1", "2001:67c:4e8::1", "31.13.64.1", "57.136.0.1"):
