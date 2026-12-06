@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "built_at": "2026-12-05T15:40:31.620518+00:00",
-  "upstream_commit": "fe7da825837bd05513b253bc3f87c164b7e26736",
-  "upstream_generated_at": "2026-12-05T07:37:38Z",
+  "built_at": "2026-12-06T00:08:21.788245+00:00",
+  "upstream_commit": "ec4ccb9c84827b08110de0ccea69b6d4b3495dd2",
+  "upstream_generated_at": "2026-12-05T20:25:31Z",
   "compiler": "sing-box version 1.12.14",
   "sources": {
     "ai_all": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ai_all.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ai_all.json",
           "sha256": "98ba92a186f4469118f48e40f3701a955f24ba20911617ee0995d5727affb63d"
         }
       },
@@ -23,7 +23,7 @@
     "ai_cloud_gpu": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ai_cloud_gpu.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ai_cloud_gpu.json",
           "sha256": "96de619435a68c51866ce3be3ba47847f132dca15f7ad087a6833167cb283d74"
         }
       },
@@ -36,7 +36,7 @@
     "ai_video": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ai_video.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ai_video.json",
           "sha256": "08fa07981a189147a6f566adf694c43fac7dda332edee8f931064144ada38372"
         }
       },
@@ -49,7 +49,7 @@
     "anthropic": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/anthropic.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/anthropic.json",
           "sha256": "f06906c02c22f0d4fe6c9d61dc58dad6831f35f213ce6bfafcca925136ca102b"
         }
       },
@@ -63,25 +63,25 @@
     "antifilter": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/antifilter.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/antifilter.json",
           "sha256": "66b7e431b134db88d9c63941fd0325bbdd6e0ae3236bcc1829d394cc6a772315"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/antifilter.lst",
-          "sha256": "4e3faf85de6c64666a26c0c0586e9055a38f0a182a01eacb680c59a8f54e056e"
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/antifilter.lst",
+          "sha256": "101578fbdf6e5130c72101ad87dcb3158fc096cd047b7027d511f449eb162856"
         }
       },
       "counts": {
         "domain_suffix": 419,
-        "ip_cidr": 811
+        "ip_cidr": 842
       },
-      "total": 1230,
-      "unique": 1230
+      "total": 1261,
+      "unique": 1261
     },
     "block": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/block.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/block.json",
           "sha256": "2744786ea91e71fc32855b75a181db31d6cf64c0f4bf266df7ff0a4800915091"
         }
       },
@@ -94,11 +94,11 @@
     "cloudflare": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/cloudflare.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/cloudflare.json",
           "sha256": "b9d0a00bd5566f8738c8774a4d1e94906b28399b18f08b2774b1341964e761d9"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/cloudflare.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/cloudflare.lst",
           "sha256": "9da903107eaa08f0702fb6213fa140267c9904f968ce0f7b32d647f95a50c3a7"
         }
       },
@@ -111,11 +111,11 @@
     "cloudfront": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/cloudfront.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/cloudfront.json",
           "sha256": "5f158f12078055e6e64bc84e0ff98e8a40585c8dd562f0a3902487f326b16825"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/cloudfront.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/cloudfront.lst",
           "sha256": "261be8d68bfaac935a57982ad3b1162ac98bfe5cc0a45b4461bc8fab073c8b86"
         }
       },
@@ -128,7 +128,7 @@
     "copilot": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/copilot.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/copilot.json",
           "sha256": "359cfea66982e67f977106248419b1b62daf7e3d2bd3d58d75dc10e6e2d8fe20"
         }
       },
@@ -142,7 +142,7 @@
     "cursor": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/cursor.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/cursor.json",
           "sha256": "b484be8212de33c539852b861ac7cde9274b3f0646c7b5d374b890d7f51ba56b"
         }
       },
@@ -155,7 +155,7 @@
     "deepseek": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/deepseek.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/deepseek.json",
           "sha256": "b58cb3740f147c0c0e8a8fe85c63e51e3b3d3edfb3309954d8cda9fe6b896d5b"
         }
       },
@@ -168,11 +168,11 @@
     "digitalocean": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/digitalocean.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/digitalocean.json",
           "sha256": "e29837a0d2896d983e25cb6a39934b8b7b83a3f847d63fb1a98e689b57484665"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/digitalocean.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/digitalocean.lst",
           "sha256": "dfaf25efb934e28b071f06f54ff13c2bc4d3b75ebcfc26975b063f88fe7a552c"
         }
       },
@@ -185,11 +185,11 @@
     "discord": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/discord.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/discord.json",
           "sha256": "de3f18e3baababee090684798cf1f1c41eee00c108dec6d5f989a0dfe2d2f4bf"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/discord.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/discord.lst",
           "sha256": "0a73a1256630e3ba94507cb74f5503eccc94df7f016851d1f13af3d0185e18e6"
         }
       },
@@ -204,11 +204,11 @@
     "discord_voice": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/discord_voice.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/discord_voice.json",
           "sha256": "b0afdf70a7f8e725e2644b15d788fb12763111d61733c5785cfcac063db29075"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/discord_voice.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/discord_voice.lst",
           "sha256": "0a73a1256630e3ba94507cb74f5503eccc94df7f016851d1f13af3d0185e18e6"
         }
       },
@@ -222,7 +222,7 @@
     "elevenlabs": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/elevenlabs.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/elevenlabs.json",
           "sha256": "7ad7a8278dcfd0b5701252a74d65857931cfc1167b961c7315b91c037e95bff2"
         }
       },
@@ -235,11 +235,11 @@
     "fastly": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/fastly.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/fastly.json",
           "sha256": "ca36ce0c0208594781eda8daad026b202911917f6541559892eb9b8b6a323f33"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/fastly.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/fastly.lst",
           "sha256": "e1f68b3892d0130ed38e119cfb30da3b9c5fc43e52e16d785838505e7dbe698d"
         }
       },
@@ -253,7 +253,7 @@
     "figma_adobe": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/figma_adobe.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/figma_adobe.json",
           "sha256": "f96550c738fde7ac01b6797fb3ee0921a2d7b0202f165c177e0816b436ddf105"
         }
       },
@@ -267,7 +267,7 @@
     "geoblock": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/geoblock.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/geoblock.json",
           "sha256": "37611b7c4826d49578640c2b97476fc99ae0f12d39d654d96ff284af36edc722"
         }
       },
@@ -282,7 +282,7 @@
     "github": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/github.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/github.json",
           "sha256": "2b5472380c5a57405acd591e637c3efa8dbd9891e4a5590f52645a81ce20fc95"
         }
       },
@@ -297,7 +297,7 @@
     "google_ai": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/google_ai.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/google_ai.json",
           "sha256": "4b6fb8f158fce6f047c997fdd344aeb64f07165c4762b38dadedde367f4f021b"
         }
       },
@@ -311,7 +311,7 @@
     "google_play": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/google_play.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/google_play.json",
           "sha256": "ac565bda6bc9acb10a509534d9d6569944bb9fc0dfeed9bbb161cc2c51c154c1"
         }
       },
@@ -325,11 +325,11 @@
     "hetzner": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/hetzner.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/hetzner.json",
           "sha256": "8b3e902977bdc4b17f160ff05864091a931c6214b1bcb832aa8f888f5c43b5b8"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/hetzner.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/hetzner.lst",
           "sha256": "0cce94ebf917b67f97ae5d92f07675eb5d9b3d996b125d35288b29c93552c431"
         }
       },
@@ -342,7 +342,7 @@
     "huggingface": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/huggingface.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/huggingface.json",
           "sha256": "ec897945fb325a3af065309ee024e80046f4a27f0261be80c03209e3011da09f"
         }
       },
@@ -355,7 +355,7 @@
     "kimi": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/kimi.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/kimi.json",
           "sha256": "89b9edc7c1a6b76981f5d9894ac11274e09096d6f1f0cd4eadb09bdccb08705b"
         }
       },
@@ -368,11 +368,11 @@
     "meta": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/meta.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/meta.json",
           "sha256": "1a97f641d62ea94d0fa0b1c16993c36acd2a5191571a5bab46957b0878cf57a9"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/meta.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/meta.lst",
           "sha256": "f5f548d4d6dbfc50771e588dd350d59386d3a8cbb62fab68aa7ffc462309203c"
         }
       },
@@ -387,7 +387,7 @@
     "midjourney": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/midjourney.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/midjourney.json",
           "sha256": "ac9964ba9e9c5e61b4b5e63c5ae5ce0777919b018f0d9339b0dbb1c951d8cfb0"
         }
       },
@@ -400,7 +400,7 @@
     "news": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/news.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/news.json",
           "sha256": "561755c45a0c0cabedc37d2c0ec51ce325214ca7c33748a4e5ade30acf751459"
         }
       },
@@ -414,7 +414,7 @@
     "openai": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/openai.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/openai.json",
           "sha256": "3f3f79030a0297d0786dc9c77a8a6996434fef15911319769bef6b577d9f9130"
         }
       },
@@ -429,7 +429,7 @@
     "openrouter": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/openrouter.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/openrouter.json",
           "sha256": "6ff2ba31fc986bac69f67234fd9393c3bafc0c85eeff7c65f1cbff7e0721cc23"
         }
       },
@@ -442,11 +442,11 @@
     "ovh": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ovh.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ovh.json",
           "sha256": "2387a4f879c0dddfcf8919ab38adf0fe58e042d64b74e4c9cc0af5209969c1ed"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/ovh.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/ovh.lst",
           "sha256": "b061c639ceb6880cb97358d08c3536fdccae30ad3e9743631e3fd9fd39d53aca"
         }
       },
@@ -459,7 +459,7 @@
     "perplexity": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/perplexity.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/perplexity.json",
           "sha256": "e817d127691134b838c83bf19e3226a0e7f85fe9813e426ca15decbc5e011750"
         }
       },
@@ -472,7 +472,7 @@
     "qwen": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/qwen.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/qwen.json",
           "sha256": "618d8cbc0b067b426ae36d29568739717b32b5efe5eb727f41965fd2085d6150"
         }
       },
@@ -485,7 +485,7 @@
     "reddit": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/reddit.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/reddit.json",
           "sha256": "88d3193a2dceb9d24b899f7570ea131e37b822e26f425f9e4832462db9109a59"
         }
       },
@@ -498,11 +498,11 @@
     "refilter": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/refilter.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/refilter.json",
           "sha256": "3ec149111efd27099c16c953b6a7a3499b6027968d5a41c973a4b9b3d58c063e"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/refilter.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/refilter.lst",
           "sha256": "ef1e2d3d816940c0c8f61d3902b4a4dbce3decd63f6d16def413f780a6d1c2d5"
         }
       },
@@ -516,7 +516,7 @@
     "ru_only_inside": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ru_only_inside.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ru_only_inside.json",
           "sha256": "2e38a6b0a6d357bc9567404adc24873d48affc803658e56ecefe6dadc76e7e1f"
         }
       },
@@ -529,11 +529,11 @@
     "ru_whitelist": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/ru_whitelist.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/ru_whitelist.json",
           "sha256": "7a1af7d35b75bda3c14b7c51d7ba260ee28d7dd1790694e8e8c81561831384ae"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/ru_whitelist.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/ru_whitelist.lst",
           "sha256": "5cf0b8862ad4f3318831dcf2e94076e221320ff47d77f1a12ebe661f613f70f6"
         }
       },
@@ -548,7 +548,7 @@
     "russia_inside": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/russia_inside.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/russia_inside.json",
           "sha256": "1e1a36a1bea5d4a3b4d77a179bd2431edc9cd9be73b887bb2dfa8114af7434bf"
         }
       },
@@ -563,7 +563,7 @@
     "spotify": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/spotify.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/spotify.json",
           "sha256": "537869311d57839b03c3cea8f475bea7b06a1b7b4726f19822bbde30c84a5f20"
         }
       },
@@ -577,11 +577,11 @@
     "telegram": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/telegram.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/telegram.json",
           "sha256": "f9239c959f8f1ba325b40b8a20cbbc4c8fe602c4c2354054d881e9e174bfc756"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/telegram.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/telegram.lst",
           "sha256": "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961"
         }
       },
@@ -595,7 +595,7 @@
     "tiktok": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/tiktok.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/tiktok.json",
           "sha256": "e39e95b00134975c1d79b5272dda8010f1effe861d0a8a88149610b3e0750f70"
         }
       },
@@ -609,7 +609,7 @@
     "twitch": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/twitch.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/twitch.json",
           "sha256": "9e9ee55da1b92b0ec5ef51d8badf599663f6c5de730c7e1a40465a2d067ab74b"
         }
       },
@@ -623,11 +623,11 @@
     "twitter": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/twitter.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/twitter.json",
           "sha256": "cd08757d5c17b5d0c8aef4b92b3f2b50f72fe2c979de7acadca1e2dae72a2b12"
         },
         "subnets": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/subnets/twitter.lst",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/subnets/twitter.lst",
           "sha256": "655a38a1c06a6131c4c705783c00b033a187d6c39bf15fde4b936207f4c00961"
         }
       },
@@ -641,7 +641,7 @@
     "whatsapp": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/whatsapp.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/whatsapp.json",
           "sha256": "9bf597566f45397b3b48da4ecbbdd9ffaa3f770992b09550b1e59e71fcab5182"
         }
       },
@@ -654,7 +654,7 @@
     "xai": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/xai.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/xai.json",
           "sha256": "ba1048718f78e89b42927344040858a0a2712162f2fd00e13d15d53feed5135a"
         }
       },
@@ -667,7 +667,7 @@
     "youtube": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/youtube.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/youtube.json",
           "sha256": "9afef02a5badc49e4c430e8c31c7bbaa6e4505380c121cc39dea06d5e3d6a372"
         }
       },
@@ -680,7 +680,7 @@
     "youtube_images": {
       "files": {
         "json": {
-          "url": "https://github.com/Dushnilin/tachyon-lists/blob/fe7da825837bd05513b253bc3f87c164b7e26736/release/json/youtube_images.json",
+          "url": "https://github.com/Dushnilin/tachyon-lists/blob/ec4ccb9c84827b08110de0ccea69b6d4b3495dd2/release/json/youtube_images.json",
           "sha256": "3ed0f79819ab966cb989f540f08d14d8f2f2c4bdd8b96e9aef48ea2523d22d79"
         }
       },
@@ -954,14 +954,14 @@
       "block": 762,
       "geoblock": 149,
       "refilter": 86501,
-      "antifilter": 499
+      "antifilter": 497
     },
     "antifilter": {
       "russia_inside": 333,
       "block": 389,
       "geoblock": 84,
-      "refilter": 499,
-      "antifilter": 1230
+      "refilter": 497,
+      "antifilter": 1261
     }
   },
   "regional_domain_comparison": {
